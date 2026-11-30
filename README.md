@@ -1,6 +1,8 @@
 # Masar
 ## Modern Data Engineering for AI Systems
 
+**Student project:** [Feras Alnasser’s Masar project and Day 1 evidence](student/PROJECT_README.md).
+
 **SDA-DSC-214 · King Saud University students · Instructor: Meaad Al-Marri**
 
 Build one Mini-Lakehouse across five evenings. You will keep raw data, produce trusted trip records, apply corrections, ingest events, reject defective data and serve AI/BI consumers. Run every lab in **Google Colab** and save your work to **your own GitHub repository each day**.
