@@ -1,3 +1,0 @@
-# One native Spark / Delta / dbt / Kafka / GX environment; these are direct pins.
--r requirements-day04.txt
--r requirements-dbt.txt
