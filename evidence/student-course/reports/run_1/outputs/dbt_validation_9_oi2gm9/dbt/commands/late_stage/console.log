@@ -1,0 +1,18 @@
+09:35:51  Running with dbt=1.9.8
+09:35:51  Registered adapter: spark=1.9.1
+09:35:52  Found 6 models, 23 data tests, 3 sources, 474 macros
+09:35:52  
+09:35:52  Concurrency: 1 threads (target='local')
+09:35:52  
+09:35:52  1 of 3 START sql view model masar_dbt_fffb4a30478e4041.stg_drivers ............. [RUN]
+09:35:52  1 of 3 OK created sql view model masar_dbt_fffb4a30478e4041.stg_drivers ........ [OK in 0.04s]
+09:35:52  2 of 3 START sql view model masar_dbt_fffb4a30478e4041.stg_gps ................. [RUN]
+09:35:52  2 of 3 OK created sql view model masar_dbt_fffb4a30478e4041.stg_gps ............ [OK in 0.04s]
+09:35:52  3 of 3 START sql view model masar_dbt_fffb4a30478e4041.stg_trips ............... [RUN]
+09:35:52  3 of 3 OK created sql view model masar_dbt_fffb4a30478e4041.stg_trips .......... [OK in 0.05s]
+09:35:52  
+09:35:52  Finished running 3 view models in 0 hours 0 minutes and 0.19 seconds (0.19s).
+09:35:52  
+09:35:52  Completed successfully
+09:35:52  
+09:35:52  Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3

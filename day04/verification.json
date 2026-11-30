@@ -1,0 +1,76 @@
+{
+  "day": 4,
+  "status": "PASSED",
+  "independent_course_runs": 2,
+  "verified_at_utc": "2026-11-29T09:44:57.225422+00:00",
+  "dataset_manifest_sha256": "20a7e45bed2980b9394c10e8532da3b9f40f614366bb2df26a88610253e768e3",
+  "code_sha256": "49dc44dca1a73b46e0fee4013ed834696e43471ce2873eea8fe4851dcc316b61",
+  "checks": {
+    "day": 4,
+    "status": "PASSED",
+    "stages": [
+      "lab05_streaming",
+      "lab06_quality"
+    ],
+    "checks": {
+      "lab05_streaming": {
+        "actual_checkpoint_files_present": true,
+        "all_events_link_to_trusted_trips": true,
+        "checkpoint_same_for_all_phases": true,
+        "event_content_matches_source": true,
+        "late_event_retained": true,
+        "phase_event_counts": true,
+        "phase_transport_counts": true,
+        "producer_consumer_offsets_reconcile": true,
+        "restart_new_execution_ids": true,
+        "restart_same_query_identity": true,
+        "source_json_text_preserved": true,
+        "transport_keys_always_unique": true,
+        "unique_events_delta_readback": true
+      },
+      "lab06_quality": {
+        "approved_readback_same_business_contents": true,
+        "data_docs_exist_for_all_three_cases": true,
+        "failed_candidate_not_promoted": true,
+        "mixed_candidate_fails_gx": true,
+        "native_mixed_counts": true,
+        "native_reasons_match_reference": true,
+        "quarantine_delta_readback": true,
+        "source_silver_untouched": true,
+        "trusted_and_rechecked_pass_gx": true
+      }
+    },
+    "code_cells_executed": 7,
+    "code_sha256": "49dc44dca1a73b46e0fee4013ed834696e43471ce2873eea8fe4851dcc316b61",
+    "notebook": "evidence/student-course/notebooks/run_1/day04.ipynb",
+    "notebook_sha256": "abeb4f47ad497fa155483e9e9953365ecd3d5b5ad26b4a4cda81a1f7b2346895",
+    "metrics": {
+      "dataset": "MASAR_SMALL_V1",
+      "day": 4,
+      "metrics": {
+        "approved_rows": 75,
+        "candidate_rows": 82,
+        "quarantined_rows": 7,
+        "total_fare_sar": "1880.60",
+        "transport_receipts": 219,
+        "unique_events": 217
+      },
+      "schema_version": "1.0"
+    },
+    "restored_previous_day": {
+      "status": "RESTORED_WITHOUT_OVERWRITE",
+      "day": 3,
+      "files_created": 1068,
+      "workspace": "outputs/day01_bronze_3rocktrq"
+    },
+    "handoff_zip_verified": true,
+    "handoff_files": 1380,
+    "elapsed_seconds": 50.38
+  },
+  "host": "GitHub Actions runner",
+  "source_git_revision": "dc1bdee5cf8182b55c8aaf222d19a0f59bae505b",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "colab_host_tested": false,
+  "workflow_url": "https://github.com/almiyead-rgb/masar-ai-data-engineering-ksu/actions/runs/46247948255"
+}

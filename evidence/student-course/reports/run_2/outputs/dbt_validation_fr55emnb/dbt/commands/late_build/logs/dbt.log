@@ -1,0 +1,1569 @@
+
+
+============================== 09:41:24.203469 | 8f98a763-add3-4f29-a9c9-40225c353adf ==============================
+09:41:24.203469 [info ] [MainThread]: Running with dbt=1.9.8
+09:41:24.203895 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'False', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/project/profiles', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target', 'invocation_command': 'dbt -f /tmp/tmp8g7mqylm.json', 'send_anonymous_usage_stats': 'False'}
+09:41:24.214903 [info ] [MainThread]: Registered adapter: spark=1.9.1
+09:41:24.232298 [debug] [MainThread]: checksum: 0013e076eac1f223a98da1a4cd20084e146744667ca7297f8091d1a48c6f7e7d, vars: {'reprocess_all': False}, profile: , target: , version: 1.9.8
+09:41:24.232769 [debug] [MainThread]: Partial parsing not enabled
+09:41:24.827914 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target/manifest.json
+09:41:24.829757 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target/semantic_manifest.json
+09:41:24.832133 [info ] [MainThread]: Found 6 models, 23 data tests, 3 sources, 474 macros
+09:41:24.833975 [info ] [MainThread]: 
+09:41:24.834320 [info ] [MainThread]: Concurrency: 1 threads (target='local')
+09:41:24.834571 [info ] [MainThread]: 
+09:41:24.834960 [debug] [MainThread]: Acquiring new spark connection 'master'
+09:41:24.836124 [debug] [ThreadPool]: Acquiring new spark connection 'list_schemas'
+09:41:24.838171 [debug] [ThreadPool]: Using spark connection "list_schemas"
+09:41:24.838509 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "list_schemas"} */
+
+    show databases
+  
+09:41:24.838770 [debug] [ThreadPool]: Opening a new connection, currently in state init
+09:41:24.846902 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+09:41:24.853704 [debug] [ThreadPool]: On list_schemas: Close
+09:41:24.855039 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_schemas, now list_None_masar_dbt_135f861dda92485c)
+09:41:24.857049 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+09:41:24.857399 [debug] [ThreadPool]: Using spark connection "list_None_masar_dbt_135f861dda92485c"
+09:41:24.857656 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "list_None_masar_dbt_135f861dda92485c"} */
+show table extended in masar_dbt_135f861dda92485c like '*'
+  
+09:41:24.857893 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+09:41:24.863884 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+09:41:24.868226 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: ROLLBACK
+09:41:24.868577 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+09:41:24.868827 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: Close
+09:41:24.870173 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+09:41:24.870491 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+09:41:24.871660 [debug] [Thread-53 ]: Began running node model.masar_day02_design.stg_drivers
+09:41:24.872114 [info ] [Thread-53 ]: 1 of 29 START sql view model masar_dbt_135f861dda92485c.stg_drivers ............ [RUN]
+09:41:24.872502 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly list_None_masar_dbt_135f861dda92485c, now model.masar_day02_design.stg_drivers)
+09:41:24.872794 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.stg_drivers
+09:41:24.875216 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.stg_drivers"
+09:41:24.875770 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.stg_drivers
+09:41:24.878483 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_drivers"
+09:41:24.878839 [debug] [Thread-53 ]: On model.masar_day02_design.stg_drivers: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_drivers"} */
+select * from (
+        -- Authored design. UTC session and isolated source registration are prerequisites.
+select trim(driver_id) as driver_id,
+       lower(trim(vehicle_type)) as vehicle_type,
+       case when trim(driver_rating) rlike '^[0-9]([.][0-9])?$'
+            then try_cast(driver_rating as decimal(3,1)) end as driver_rating
+from masar_bronze_135f861dda92485c.drivers
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    
+09:41:24.879137 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:24.886667 [debug] [Thread-53 ]: SQL status: OK in 0.007 seconds
+09:41:24.891536 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.stg_drivers"
+09:41:24.892136 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:24.892473 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_drivers"
+09:41:24.892766 [debug] [Thread-53 ]: On model.masar_day02_design.stg_drivers: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_drivers"} */
+create or replace view masar_dbt_135f861dda92485c.stg_drivers
+  
+    
+    (
+    
+  
+    `driver_id` 
+, 
+  
+    `vehicle_type` 
+, 
+  
+    `driver_rating` 
+
+  
+
+    )
+  
+  comment ''
+      
+  as
+    -- Authored design. UTC session and isolated source registration are prerequisites.
+select trim(driver_id) as driver_id,
+       lower(trim(vehicle_type)) as vehicle_type,
+       case when trim(driver_rating) rlike '^[0-9]([.][0-9])?$'
+            then try_cast(driver_rating as decimal(3,1)) end as driver_rating
+from masar_bronze_135f861dda92485c.drivers
+
+09:41:24.905565 [debug] [Thread-53 ]: SQL status: OK in 0.012 seconds
+09:41:24.908690 [debug] [Thread-53 ]: On model.masar_day02_design.stg_drivers: ROLLBACK
+09:41:24.909248 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:24.909747 [debug] [Thread-53 ]: On model.masar_day02_design.stg_drivers: Close
+09:41:24.910745 [info ] [Thread-53 ]: 1 of 29 OK created sql view model masar_dbt_135f861dda92485c.stg_drivers ....... [OK in 0.04s]
+09:41:24.911501 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.stg_drivers
+09:41:24.912026 [debug] [Thread-53 ]: Began running node model.masar_day02_design.stg_gps
+09:41:24.912762 [info ] [Thread-53 ]: 2 of 29 START sql view model masar_dbt_135f861dda92485c.stg_gps ................ [RUN]
+09:41:24.913509 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_drivers, now model.masar_day02_design.stg_gps)
+09:41:24.914018 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.stg_gps
+09:41:24.918964 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.stg_gps"
+09:41:24.919708 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.stg_gps
+09:41:24.923675 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_gps"
+09:41:24.924252 [debug] [Thread-53 ]: On model.masar_day02_design.stg_gps: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_gps"} */
+select * from (
+        -- A parsed model is not a Kafka or streaming implementation.
+with parsed as (
+    select from_json(raw_json,
+        'event_id string, trip_id string, city string, event_ts string, synthetic boolean, location struct<lat:double,lon:double>') as e,
+        _batch_id
+    from masar_bronze_135f861dda92485c.gps_events
+)
+select e.event_id as event_id, e.trip_id as trip_id,
+       try_cast(e.event_ts as timestamp) as event_utc,
+       e.location.lat as latitude, e.location.lon as longitude,
+       e.synthetic as synthetic, _batch_id
+from parsed
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    
+09:41:24.924738 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:24.934342 [debug] [Thread-53 ]: SQL status: OK in 0.010 seconds
+09:41:24.940380 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.stg_gps"
+09:41:24.940913 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:24.941247 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_gps"
+09:41:24.941547 [debug] [Thread-53 ]: On model.masar_day02_design.stg_gps: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_gps"} */
+create or replace view masar_dbt_135f861dda92485c.stg_gps
+  
+    
+    (
+    
+  
+    `event_id` 
+, 
+  
+    `trip_id` 
+, 
+  
+    `event_utc` 
+, 
+  
+    `latitude` 
+, 
+  
+    `longitude` 
+, 
+  
+    `synthetic` 
+, 
+  
+    `_batch_id` 
+
+  
+
+    )
+  
+  comment ''
+      
+  as
+    -- A parsed model is not a Kafka or streaming implementation.
+with parsed as (
+    select from_json(raw_json,
+        'event_id string, trip_id string, city string, event_ts string, synthetic boolean, location struct<lat:double,lon:double>') as e,
+        _batch_id
+    from masar_bronze_135f861dda92485c.gps_events
+)
+select e.event_id as event_id, e.trip_id as trip_id,
+       try_cast(e.event_ts as timestamp) as event_utc,
+       e.location.lat as latitude, e.location.lon as longitude,
+       e.synthetic as synthetic, _batch_id
+from parsed
+
+09:41:24.956404 [debug] [Thread-53 ]: SQL status: OK in 0.014 seconds
+09:41:24.958152 [debug] [Thread-53 ]: On model.masar_day02_design.stg_gps: ROLLBACK
+09:41:24.958494 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:24.958763 [debug] [Thread-53 ]: On model.masar_day02_design.stg_gps: Close
+09:41:24.959407 [info ] [Thread-53 ]: 2 of 29 OK created sql view model masar_dbt_135f861dda92485c.stg_gps ........... [OK in 0.05s]
+09:41:24.959816 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.stg_gps
+09:41:24.960122 [debug] [Thread-53 ]: Began running node model.masar_day02_design.stg_trips
+09:41:24.960488 [info ] [Thread-53 ]: 3 of 29 START sql view model masar_dbt_135f861dda92485c.stg_trips .............. [RUN]
+09:41:24.960818 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_gps, now model.masar_day02_design.stg_trips)
+09:41:24.961121 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.stg_trips
+09:41:24.963793 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.stg_trips"
+09:41:24.964513 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.stg_trips
+09:41:24.967125 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_trips"
+09:41:24.967512 [debug] [Thread-53 ]: On model.masar_day02_design.stg_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_trips"} */
+select * from (
+        -- Receipt-grain staging. Execution is pending; source files remain unchanged.
+with typed as (
+    select
+        trim(trip_id) as trip_id,
+        trim(driver_id) as driver_id,
+        case lower(trim(city))
+          when 'riyadh' then 'Riyadh'
+          when 'jeddah' then 'Jeddah'
+          when 'dammam' then 'Dammam'
+        end as city,
+        try_cast(trim(start_ts) as timestamp) as start_utc,
+        try_cast(trim(end_ts) as timestamp) as end_utc,
+        case when trim(fare_sar) rlike '^[+-]?[0-9]+([.][0-9]{1,2})?$'
+             then try_cast(trim(fare_sar) as decimal(12,2)) end as fare_sar,
+        case when trim(distance_km) rlike '^[+-]?[0-9]+([.][0-9]{1,2})?$'
+             then try_cast(trim(distance_km) as decimal(12,2)) end as distance_km,
+        case when _source_file = 'correction.csv' then 2 else 1 end as source_revision,
+        _source_file, _source_sha256, _batch_id, _ingested_at,
+        start_ts as raw_start_ts, end_ts as raw_end_ts
+    from masar_bronze_135f861dda92485c.trips
+)
+select *,
+    unix_timestamp(end_utc) - unix_timestamp(start_utc) as duration_seconds,
+    to_date(from_utc_timestamp(start_utc, 'Asia/Riyadh')) as trip_date_local
+from typed
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    
+09:41:24.967821 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:24.981592 [debug] [Thread-53 ]: SQL status: OK in 0.014 seconds
+09:41:24.989273 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.stg_trips"
+09:41:24.989848 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:24.990148 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.stg_trips"
+09:41:24.990500 [debug] [Thread-53 ]: On model.masar_day02_design.stg_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.stg_trips"} */
+create or replace view masar_dbt_135f861dda92485c.stg_trips
+  
+    
+    (
+    
+  
+    `trip_id` 
+, 
+  
+    `driver_id` 
+, 
+  
+    `city` 
+, 
+  
+    `start_utc` 
+, 
+  
+    `end_utc` 
+, 
+  
+    `fare_sar` 
+, 
+  
+    `distance_km` 
+, 
+  
+    `source_revision` 
+, 
+  
+    `_source_file` 
+, 
+  
+    `_source_sha256` 
+, 
+  
+    `_batch_id` 
+, 
+  
+    `_ingested_at` 
+, 
+  
+    `raw_start_ts` 
+, 
+  
+    `raw_end_ts` 
+, 
+  
+    `duration_seconds` 
+, 
+  
+    `trip_date_local` 
+
+  
+
+    )
+  
+  comment 'Receipt-grain staging; trip_id is deliberately not unique here.'
+      
+  as
+    -- Receipt-grain staging. Execution is pending; source files remain unchanged.
+with typed as (
+    select
+        trim(trip_id) as trip_id,
+        trim(driver_id) as driver_id,
+        case lower(trim(city))
+          when 'riyadh' then 'Riyadh'
+          when 'jeddah' then 'Jeddah'
+          when 'dammam' then 'Dammam'
+        end as city,
+        try_cast(trim(start_ts) as timestamp) as start_utc,
+        try_cast(trim(end_ts) as timestamp) as end_utc,
+        case when trim(fare_sar) rlike '^[+-]?[0-9]+([.][0-9]{1,2})?$'
+             then try_cast(trim(fare_sar) as decimal(12,2)) end as fare_sar,
+        case when trim(distance_km) rlike '^[+-]?[0-9]+([.][0-9]{1,2})?$'
+             then try_cast(trim(distance_km) as decimal(12,2)) end as distance_km,
+        case when _source_file = 'correction.csv' then 2 else 1 end as source_revision,
+        _source_file, _source_sha256, _batch_id, _ingested_at,
+        start_ts as raw_start_ts, end_ts as raw_end_ts
+    from masar_bronze_135f861dda92485c.trips
+)
+select *,
+    unix_timestamp(end_utc) - unix_timestamp(start_utc) as duration_seconds,
+    to_date(from_utc_timestamp(start_utc, 'Asia/Riyadh')) as trip_date_local
+from typed
+
+09:41:25.023137 [debug] [Thread-53 ]: SQL status: OK in 0.032 seconds
+09:41:25.026072 [debug] [Thread-53 ]: On model.masar_day02_design.stg_trips: ROLLBACK
+09:41:25.026633 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.027100 [debug] [Thread-53 ]: On model.masar_day02_design.stg_trips: Close
+09:41:25.028142 [info ] [Thread-53 ]: 3 of 29 OK created sql view model masar_dbt_135f861dda92485c.stg_trips ......... [OK in 0.07s]
+09:41:25.028880 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.stg_trips
+09:41:25.029473 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:41:25.029969 [info ] [Thread-53 ]: 4 of 29 START test not_null_stg_drivers_driver_id .............................. [RUN]
+09:41:25.030590 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_trips, now test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a)
+09:41:25.031078 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:41:25.036654 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a"
+09:41:25.037908 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:41:25.041114 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a"
+09:41:25.041935 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.042438 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a"
+09:41:25.042886 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select driver_id
+from masar_dbt_135f861dda92485c.stg_drivers
+where driver_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.043355 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.054779 [debug] [Thread-53 ]: SQL status: OK in 0.011 seconds
+09:41:25.125441 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a: ROLLBACK
+09:41:25.125920 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.126267 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a: Close
+09:41:25.127209 [info ] [Thread-53 ]: 4 of 29 PASS not_null_stg_drivers_driver_id .................................... [PASS in 0.10s]
+09:41:25.127973 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:41:25.128562 [debug] [Thread-53 ]: Began running node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:41:25.129026 [info ] [Thread-53 ]: 5 of 29 START test unique_stg_drivers_driver_id ................................ [RUN]
+09:41:25.129813 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a, now test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4)
+09:41:25.130307 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:41:25.134287 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4"
+09:41:25.134771 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:41:25.136895 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4"
+09:41:25.137412 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.137716 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4"
+09:41:25.138000 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    driver_id as unique_field,
+    count(*) as n_records
+
+from masar_dbt_135f861dda92485c.stg_drivers
+where driver_id is not null
+group by driver_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.138324 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.148366 [debug] [Thread-53 ]: SQL status: OK in 0.010 seconds
+09:41:25.242909 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4: ROLLBACK
+09:41:25.243386 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.243678 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4: Close
+09:41:25.244196 [info ] [Thread-53 ]: 5 of 29 PASS unique_stg_drivers_driver_id ...................................... [PASS in 0.11s]
+09:41:25.244610 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:41:25.244930 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:41:25.245262 [info ] [Thread-53 ]: 6 of 29 START test not_null_stg_gps_event_id ................................... [RUN]
+09:41:25.245675 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4, now test.masar_day02_design.not_null_stg_gps_event_id.befc851f05)
+09:41:25.245957 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:41:25.249685 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_gps_event_id.befc851f05"
+09:41:25.250229 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:41:25.253670 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_gps_event_id.befc851f05"
+09:41:25.254195 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.254497 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_gps_event_id.befc851f05"
+09:41:25.254781 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_gps_event_id.befc851f05: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_gps_event_id.befc851f05"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_id
+from masar_dbt_135f861dda92485c.stg_gps
+where event_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.255061 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.265625 [debug] [Thread-53 ]: SQL status: OK in 0.010 seconds
+09:41:25.342085 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_gps_event_id.befc851f05: ROLLBACK
+09:41:25.342576 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.342864 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_gps_event_id.befc851f05: Close
+09:41:25.343379 [info ] [Thread-53 ]: 6 of 29 PASS not_null_stg_gps_event_id ......................................... [PASS in 0.10s]
+09:41:25.343792 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:41:25.344112 [debug] [Thread-53 ]: Began running node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:41:25.344486 [info ] [Thread-53 ]: 7 of 29 START test unique_stg_gps_event_id ..................................... [RUN]
+09:41:25.344833 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_gps_event_id.befc851f05, now test.masar_day02_design.unique_stg_gps_event_id.675d531bb5)
+09:41:25.345124 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:41:25.348789 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.unique_stg_gps_event_id.675d531bb5"
+09:41:25.349348 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:41:25.351344 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.unique_stg_gps_event_id.675d531bb5"
+09:41:25.351806 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.352093 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.unique_stg_gps_event_id.675d531bb5"
+09:41:25.352411 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_gps_event_id.675d531bb5: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.unique_stg_gps_event_id.675d531bb5"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    event_id as unique_field,
+    count(*) as n_records
+
+from masar_dbt_135f861dda92485c.stg_gps
+where event_id is not null
+group by event_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.352685 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.364409 [debug] [Thread-53 ]: SQL status: OK in 0.012 seconds
+09:41:25.455841 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_gps_event_id.675d531bb5: ROLLBACK
+09:41:25.456313 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.456607 [debug] [Thread-53 ]: On test.masar_day02_design.unique_stg_gps_event_id.675d531bb5: Close
+09:41:25.457125 [info ] [Thread-53 ]: 7 of 29 PASS unique_stg_gps_event_id ........................................... [PASS in 0.11s]
+09:41:25.457549 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:41:25.457862 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_dimension_and_gps_contract
+09:41:25.458141 [info ] [Thread-53 ]: 8 of 29 START test assert_dimension_and_gps_contract ........................... [RUN]
+09:41:25.458503 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_stg_gps_event_id.675d531bb5, now test.masar_day02_design.assert_dimension_and_gps_contract)
+09:41:25.458779 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_dimension_and_gps_contract
+09:41:25.461936 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_dimension_and_gps_contract"
+09:41:25.462623 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_dimension_and_gps_contract
+09:41:25.464745 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_dimension_and_gps_contract"
+09:41:25.465284 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.465589 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_dimension_and_gps_contract"
+09:41:25.465884 [debug] [Thread-53 ]: On test.masar_day02_design.assert_dimension_and_gps_contract: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_dimension_and_gps_contract"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+select cast(driver_id as string) as bad_id from masar_dbt_135f861dda92485c.stg_drivers
+where driver_id is null or driver_id = '' or vehicle_type is null
+   or vehicle_type not in ('sedan','suv')
+   or driver_rating is null or driver_rating < 0 or driver_rating > 5
+union all
+select cast(event_id as string) from masar_dbt_135f861dda92485c.stg_gps
+where event_id is null or event_id = '' or event_utc is null
+   or latitude is null or longitude is null or isnan(latitude) or isnan(longitude)
+   or latitude not between -90 and 90 or longitude not between -180 and 180
+   or synthetic is null or synthetic = false
+union all
+select cast(g.event_id as string) from masar_dbt_135f861dda92485c.stg_gps g
+left anti join masar_dbt_135f861dda92485c.stg_trips t on g.trip_id = t.trip_id
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.466191 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.496787 [debug] [Thread-53 ]: SQL status: OK in 0.030 seconds
+09:41:25.792067 [debug] [Thread-53 ]: On test.masar_day02_design.assert_dimension_and_gps_contract: ROLLBACK
+09:41:25.792886 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:25.793322 [debug] [Thread-53 ]: On test.masar_day02_design.assert_dimension_and_gps_contract: Close
+09:41:25.793929 [info ] [Thread-53 ]: 8 of 29 PASS assert_dimension_and_gps_contract ................................. [PASS in 0.34s]
+09:41:25.794391 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_dimension_and_gps_contract
+09:41:25.794725 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_driver_relationship
+09:41:25.795020 [info ] [Thread-53 ]: 9 of 29 START test assert_driver_relationship .................................. [RUN]
+09:41:25.795396 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_dimension_and_gps_contract, now test.masar_day02_design.assert_driver_relationship)
+09:41:25.795685 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_driver_relationship
+09:41:25.798551 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_driver_relationship"
+09:41:25.799206 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_driver_relationship
+09:41:25.801358 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_driver_relationship"
+09:41:25.801825 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:25.802116 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_driver_relationship"
+09:41:25.802428 [debug] [Thread-53 ]: On test.masar_day02_design.assert_driver_relationship: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_driver_relationship"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+select t.trip_id from masar_dbt_135f861dda92485c.stg_trips t
+left anti join masar_dbt_135f861dda92485c.stg_drivers d on t.driver_id = d.driver_id
+  
+  
+      
+    ) dbt_internal_test
+09:41:25.802707 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:25.822013 [debug] [Thread-53 ]: SQL status: OK in 0.019 seconds
+09:41:26.005226 [debug] [Thread-53 ]: On test.masar_day02_design.assert_driver_relationship: ROLLBACK
+09:41:26.005687 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.005981 [debug] [Thread-53 ]: On test.masar_day02_design.assert_driver_relationship: Close
+09:41:26.006510 [info ] [Thread-53 ]: 9 of 29 PASS assert_driver_relationship ........................................ [PASS in 0.21s]
+09:41:26.006923 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_driver_relationship
+09:41:26.007260 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_ingestion_contract
+09:41:26.007553 [info ] [Thread-53 ]: 10 of 29 START test assert_ingestion_contract .................................. [RUN]
+09:41:26.007884 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_driver_relationship, now test.masar_day02_design.assert_ingestion_contract)
+09:41:26.008177 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_ingestion_contract
+09:41:26.011355 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_ingestion_contract"
+09:41:26.012031 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_ingestion_contract
+09:41:26.014122 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_ingestion_contract"
+09:41:26.014639 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.014936 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_ingestion_contract"
+09:41:26.015270 [debug] [Thread-53 ]: On test.masar_day02_design.assert_ingestion_contract: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_ingestion_contract"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+-- Source freshness alone would miss null or future arrival timestamps.
+select trip_id from masar_dbt_135f861dda92485c.stg_trips
+where _ingested_at is null or _ingested_at > current_timestamp() + interval 5 minutes
+   or _batch_id is null or _batch_id = ''
+   or _source_sha256 is null or not _source_sha256 rlike '^[a-f0-9]{64}$'
+
+union all
+select driver_id from masar_bronze_135f861dda92485c.drivers
+where _ingested_at is null or _ingested_at > current_timestamp() + interval 5 minutes
+union all
+select _batch_id from masar_bronze_135f861dda92485c.gps_events
+where _ingested_at is null or _ingested_at > current_timestamp() + interval 5 minutes
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.015572 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.071410 [debug] [Thread-53 ]: SQL status: OK in 0.056 seconds
+09:41:26.325469 [debug] [Thread-53 ]: On test.masar_day02_design.assert_ingestion_contract: ROLLBACK
+09:41:26.325941 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.326255 [debug] [Thread-53 ]: On test.masar_day02_design.assert_ingestion_contract: Close
+09:41:26.326754 [info ] [Thread-53 ]: 10 of 29 PASS assert_ingestion_contract ........................................ [PASS in 0.32s]
+09:41:26.327180 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_ingestion_contract
+09:41:26.327507 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_no_same_revision_conflicts
+09:41:26.327793 [info ] [Thread-53 ]: 11 of 29 START test assert_no_same_revision_conflicts .......................... [RUN]
+09:41:26.328126 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_ingestion_contract, now test.masar_day02_design.assert_no_same_revision_conflicts)
+09:41:26.328432 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_no_same_revision_conflicts
+09:41:26.331108 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_no_same_revision_conflicts"
+09:41:26.331731 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_no_same_revision_conflicts
+09:41:26.333689 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_no_same_revision_conflicts"
+09:41:26.334183 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.334485 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_no_same_revision_conflicts"
+09:41:26.334775 [debug] [Thread-53 ]: On test.masar_day02_design.assert_no_same_revision_conflicts: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_no_same_revision_conflicts"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+-- Content conflicts are not ordinary duplicate receipts.
+select trip_id, source_revision
+from masar_dbt_135f861dda92485c.stg_trips
+group by trip_id, source_revision
+having count(distinct to_json(named_struct(
+    'driver_id',driver_id,'city',city,'start',start_utc,'end',end_utc,
+    'fare',fare_sar,'distance',distance_km))) > 1
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.335053 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.351137 [debug] [Thread-53 ]: SQL status: OK in 0.016 seconds
+09:41:26.519340 [debug] [Thread-53 ]: On test.masar_day02_design.assert_no_same_revision_conflicts: ROLLBACK
+09:41:26.519959 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.520453 [debug] [Thread-53 ]: On test.masar_day02_design.assert_no_same_revision_conflicts: Close
+09:41:26.521211 [info ] [Thread-53 ]: 11 of 29 PASS assert_no_same_revision_conflicts ................................ [PASS in 0.19s]
+09:41:26.521882 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_no_same_revision_conflicts
+09:41:26.522398 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_stage_contract
+09:41:26.523006 [info ] [Thread-53 ]: 12 of 29 START test assert_stage_contract ...................................... [RUN]
+09:41:26.523440 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_no_same_revision_conflicts, now test.masar_day02_design.assert_stage_contract)
+09:41:26.523739 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_stage_contract
+09:41:26.526540 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_stage_contract"
+09:41:26.527035 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_stage_contract
+09:41:26.530928 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_stage_contract"
+09:41:26.531441 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.531729 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_stage_contract"
+09:41:26.532017 [debug] [Thread-53 ]: On test.masar_day02_design.assert_stage_contract: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_stage_contract"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+-- Singular test: any returned row is a failure. Never silently discard it.
+select trip_id from masar_dbt_135f861dda92485c.stg_trips
+where trip_id is null or trip_id = '' or city is null
+   or start_utc is null or end_utc is null or end_utc <= start_utc
+   or fare_sar is null or fare_sar < 0
+   or distance_km is null or distance_km <= 0
+   or _source_file is null or _source_file not in ('trips.csv', 'late_trips.csv', 'correction.csv')
+   or not trim(raw_start_ts) rlike '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|[+-](0[0-9]|1[0-4]):[0-5][0-9])$'
+   or not trim(raw_end_ts) rlike '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|[+-](0[0-9]|1[0-4]):[0-5][0-9])$'
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.532319 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.548783 [debug] [Thread-53 ]: SQL status: OK in 0.016 seconds
+09:41:26.640424 [debug] [Thread-53 ]: On test.masar_day02_design.assert_stage_contract: ROLLBACK
+09:41:26.640848 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.641180 [debug] [Thread-53 ]: On test.masar_day02_design.assert_stage_contract: Close
+09:41:26.641708 [info ] [Thread-53 ]: 12 of 29 PASS assert_stage_contract ............................................ [PASS in 0.12s]
+09:41:26.642131 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_stage_contract
+09:41:26.642479 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:41:26.642771 [info ] [Thread-53 ]: 13 of 29 START test not_null_stg_trips_driver_id ............................... [RUN]
+09:41:26.643107 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_stage_contract, now test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333)
+09:41:26.643406 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:41:26.647130 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333"
+09:41:26.647768 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:41:26.649827 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333"
+09:41:26.650339 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.650643 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333"
+09:41:26.650927 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select driver_id
+from masar_dbt_135f861dda92485c.stg_trips
+where driver_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.651227 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.666960 [debug] [Thread-53 ]: SQL status: OK in 0.016 seconds
+09:41:26.748189 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333: ROLLBACK
+09:41:26.748628 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.748928 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333: Close
+09:41:26.749483 [info ] [Thread-53 ]: 13 of 29 PASS not_null_stg_trips_driver_id ..................................... [PASS in 0.11s]
+09:41:26.749904 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:41:26.750245 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:41:26.750548 [info ] [Thread-53 ]: 14 of 29 START test not_null_stg_trips_end_utc ................................. [RUN]
+09:41:26.750882 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333, now test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d)
+09:41:26.751176 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:41:26.754915 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d"
+09:41:26.755555 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:41:26.757587 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d"
+09:41:26.758056 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.758376 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d"
+09:41:26.758662 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select end_utc
+from masar_dbt_135f861dda92485c.stg_trips
+where end_utc is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.758937 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.783443 [debug] [Thread-53 ]: SQL status: OK in 0.024 seconds
+09:41:26.857253 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d: ROLLBACK
+09:41:26.857717 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.858005 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d: Close
+09:41:26.858528 [info ] [Thread-53 ]: 14 of 29 PASS not_null_stg_trips_end_utc ....................................... [PASS in 0.11s]
+09:41:26.858946 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:41:26.859283 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:41:26.859572 [info ] [Thread-53 ]: 15 of 29 START test not_null_stg_trips_start_utc ............................... [RUN]
+09:41:26.860044 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d, now test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd)
+09:41:26.860356 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:41:26.864114 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd"
+09:41:26.864666 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:41:26.866671 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd"
+09:41:26.867146 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.867467 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd"
+09:41:26.867748 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select start_utc
+from masar_dbt_135f861dda92485c.stg_trips
+where start_utc is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.868030 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.883000 [debug] [Thread-53 ]: SQL status: OK in 0.015 seconds
+09:41:26.952512 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd: ROLLBACK
+09:41:26.953308 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:26.953853 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd: Close
+09:41:26.954643 [info ] [Thread-53 ]: 15 of 29 PASS not_null_stg_trips_start_utc ..................................... [PASS in 0.09s]
+09:41:26.955403 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:41:26.955961 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:41:26.956615 [info ] [Thread-53 ]: 16 of 29 START test not_null_stg_trips_trip_id ................................. [RUN]
+09:41:26.957249 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd, now test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2)
+09:41:26.957594 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:41:26.961386 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2"
+09:41:26.962059 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:41:26.964982 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2"
+09:41:26.965536 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:26.965837 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2"
+09:41:26.966126 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_id
+from masar_dbt_135f861dda92485c.stg_trips
+where trip_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:26.966435 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:26.981337 [debug] [Thread-53 ]: SQL status: OK in 0.015 seconds
+09:41:27.068618 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2: ROLLBACK
+09:41:27.069390 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:27.071913 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2: Close
+09:41:27.072770 [info ] [Thread-53 ]: 16 of 29 PASS not_null_stg_trips_trip_id ....................................... [PASS in 0.12s]
+09:41:27.073542 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:41:27.074414 [debug] [Thread-53 ]: Began running node model.masar_day02_design.int_trip_candidates
+09:41:27.075116 [info ] [Thread-53 ]: 17 of 29 START sql view model masar_dbt_135f861dda92485c.int_trip_candidates ... [RUN]
+09:41:27.075746 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2, now model.masar_day02_design.int_trip_candidates)
+09:41:27.076214 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.int_trip_candidates
+09:41:27.080223 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.int_trip_candidates"
+09:41:27.081027 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.int_trip_candidates
+09:41:27.084990 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.int_trip_candidates"
+09:41:27.085600 [debug] [Thread-53 ]: On model.masar_day02_design.int_trip_candidates: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.int_trip_candidates"} */
+select * from (
+        -- Rank the full receipt history BEFORE the incremental ingestion-time filter.
+-- Pre-merge tests reject same-revision conflicts; this ranking never hides them.
+with enriched as (
+    select t.*, d.vehicle_type, d.driver_rating,
+        sha2(to_json(named_struct(
+          'driver_id', t.driver_id, 'city', t.city,
+          'start_utc', t.start_utc, 'end_utc', t.end_utc,
+          'fare_sar', t.fare_sar, 'distance_km', t.distance_km,
+          'vehicle_type', d.vehicle_type, 'driver_rating', d.driver_rating)), 256) as _payload_hash
+    from masar_dbt_135f861dda92485c.stg_trips t
+    left join masar_dbt_135f861dda92485c.stg_drivers d using (driver_id)
+), ranked as (
+    select *, row_number() over (
+      partition by trip_id order by source_revision desc, _ingested_at desc,
+      _source_sha256 asc, _batch_id asc) as receipt_rank
+    from enriched
+)
+select trip_id, driver_id, city, start_utc, end_utc, trip_date_local,
+       fare_sar, distance_km, duration_seconds, vehicle_type, driver_rating,
+       source_revision, _source_file, _source_sha256, _ingested_at, _payload_hash
+from ranked where receipt_rank = 1
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    
+09:41:27.086125 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:27.122386 [debug] [Thread-53 ]: SQL status: OK in 0.036 seconds
+09:41:27.136995 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.int_trip_candidates"
+09:41:27.138010 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:27.138558 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.int_trip_candidates"
+09:41:27.139052 [debug] [Thread-53 ]: On model.masar_day02_design.int_trip_candidates: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.int_trip_candidates"} */
+create or replace view masar_dbt_135f861dda92485c.int_trip_candidates
+  
+    
+    (
+    
+  
+    `trip_id` 
+, 
+  
+    `driver_id` 
+, 
+  
+    `city` 
+, 
+  
+    `start_utc` 
+, 
+  
+    `end_utc` 
+, 
+  
+    `trip_date_local` 
+, 
+  
+    `fare_sar` 
+, 
+  
+    `distance_km` 
+, 
+  
+    `duration_seconds` 
+, 
+  
+    `vehicle_type` 
+, 
+  
+    `driver_rating` 
+, 
+  
+    `source_revision` 
+, 
+  
+    `_source_file` 
+, 
+  
+    `_source_sha256` 
+, 
+  
+    `_ingested_at` 
+, 
+  
+    `_payload_hash` 
+
+  
+
+    )
+  
+  comment 'One highest-revision receipt per trip; source conflicts fail before ranking.'
+      
+  as
+    -- Rank the full receipt history BEFORE the incremental ingestion-time filter.
+-- Pre-merge tests reject same-revision conflicts; this ranking never hides them.
+with enriched as (
+    select t.*, d.vehicle_type, d.driver_rating,
+        sha2(to_json(named_struct(
+          'driver_id', t.driver_id, 'city', t.city,
+          'start_utc', t.start_utc, 'end_utc', t.end_utc,
+          'fare_sar', t.fare_sar, 'distance_km', t.distance_km,
+          'vehicle_type', d.vehicle_type, 'driver_rating', d.driver_rating)), 256) as _payload_hash
+    from masar_dbt_135f861dda92485c.stg_trips t
+    left join masar_dbt_135f861dda92485c.stg_drivers d using (driver_id)
+), ranked as (
+    select *, row_number() over (
+      partition by trip_id order by source_revision desc, _ingested_at desc,
+      _source_sha256 asc, _batch_id asc) as receipt_rank
+    from enriched
+)
+select trip_id, driver_id, city, start_utc, end_utc, trip_date_local,
+       fare_sar, distance_km, duration_seconds, vehicle_type, driver_rating,
+       source_revision, _source_file, _source_sha256, _ingested_at, _payload_hash
+from ranked where receipt_rank = 1
+
+09:41:27.202924 [debug] [Thread-53 ]: SQL status: OK in 0.063 seconds
+09:41:27.205568 [debug] [Thread-53 ]: On model.masar_day02_design.int_trip_candidates: ROLLBACK
+09:41:27.206017 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:27.206418 [debug] [Thread-53 ]: On model.masar_day02_design.int_trip_candidates: Close
+09:41:27.207317 [info ] [Thread-53 ]: 17 of 29 OK created sql view model masar_dbt_135f861dda92485c.int_trip_candidates  [OK in 0.13s]
+09:41:27.207905 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.int_trip_candidates
+09:41:27.208912 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:41:27.209371 [info ] [Thread-53 ]: 18 of 29 START test not_null_int_trip_candidates_trip_id ....................... [RUN]
+09:41:27.209846 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.int_trip_candidates, now test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf)
+09:41:27.210266 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:41:27.215257 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf"
+09:41:27.216027 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:41:27.218869 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf"
+09:41:27.219554 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:27.219956 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf"
+09:41:27.220381 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_id
+from masar_dbt_135f861dda92485c.int_trip_candidates
+where trip_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:27.220766 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:27.253872 [debug] [Thread-53 ]: SQL status: OK in 0.033 seconds
+09:41:27.440100 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf: ROLLBACK
+09:41:27.440574 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:27.440867 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf: Close
+09:41:27.441427 [info ] [Thread-53 ]: 18 of 29 PASS not_null_int_trip_candidates_trip_id ............................. [PASS in 0.23s]
+09:41:27.441850 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:41:27.442192 [debug] [Thread-53 ]: Began running node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:41:27.442490 [info ] [Thread-53 ]: 19 of 29 START test unique_int_trip_candidates_trip_id ......................... [RUN]
+09:41:27.442821 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf, now test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4)
+09:41:27.443109 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:41:27.446863 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4"
+09:41:27.447572 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:41:27.449717 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4"
+09:41:27.450213 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:27.450518 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4"
+09:41:27.450808 [debug] [Thread-53 ]: On test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    trip_id as unique_field,
+    count(*) as n_records
+
+from masar_dbt_135f861dda92485c.int_trip_candidates
+where trip_id is not null
+group by trip_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:27.451089 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:27.486442 [debug] [Thread-53 ]: SQL status: OK in 0.035 seconds
+09:41:27.700573 [debug] [Thread-53 ]: On test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4: ROLLBACK
+09:41:27.701022 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:27.701343 [debug] [Thread-53 ]: On test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4: Close
+09:41:27.701849 [info ] [Thread-53 ]: 19 of 29 PASS unique_int_trip_candidates_trip_id ............................... [PASS in 0.26s]
+09:41:27.702316 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:41:27.703330 [debug] [Thread-53 ]: Began running node model.masar_day02_design.silver_trips
+09:41:27.703777 [info ] [Thread-53 ]: 20 of 29 START sql incremental model masar_dbt_135f861dda92485c.silver_trips ... [RUN]
+09:41:27.704189 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4, now model.masar_day02_design.silver_trips)
+09:41:27.704490 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.silver_trips
+09:41:27.708143 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.silver_trips"
+09:41:27.708740 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.silver_trips
+09:41:27.711305 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:27.711644 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:27.711934 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+  
+    create or replace temporary view silver_trips__dbt_tmp as
+      -- One current row per trip. Look back on ingestion time, not trip event date.
+-- A late June trip must not disappear because the session is run in September.
+with candidates as (
+    select * from masar_dbt_135f861dda92485c.int_trip_candidates
+    
+    where _ingested_at >= (
+      select coalesce(max(_ingested_at), cast('1970-01-01 00:00:00' as timestamp))
+             - interval 3 days from masar_dbt_135f861dda92485c.silver_trips
+    )
+    
+)
+select s.* from candidates s
+
+left join masar_dbt_135f861dda92485c.silver_trips t on s.trip_id = t.trip_id
+where t.trip_id is null or s.source_revision > t.source_revision
+
+  
+09:41:27.712250 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:27.846716 [debug] [Thread-53 ]: SQL status: OK in 0.134 seconds
+09:41:27.851392 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:27.854391 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+      describe extended masar_dbt_135f861dda92485c.silver_trips
+  
+09:41:27.875941 [debug] [Thread-53 ]: SQL status: OK in 0.019 seconds
+09:41:27.889713 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.silver_trips"
+09:41:27.890427 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:27.890754 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+    -- back compat for old kwarg name
+  
+  
+  
+      
+          
+          
+      
+  
+
+  
+
+  merge into masar_dbt_135f861dda92485c.silver_trips as DBT_INTERNAL_DEST
+      using silver_trips__dbt_tmp as DBT_INTERNAL_SOURCE
+      on 
+              DBT_INTERNAL_SOURCE.trip_id = DBT_INTERNAL_DEST.trip_id
+          
+
+      when matched then update set
+         * 
+
+      when not matched then insert *
+
+09:41:28.725239 [debug] [Thread-53 ]: SQL status: OK in 0.834 seconds
+09:41:28.727747 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:28.728137 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+    
+        
+          alter table masar_dbt_135f861dda92485c.silver_trips change column
+              trip_id
+              comment '';
+        
+      
+  
+09:41:28.774612 [debug] [Thread-53 ]: SQL status: OK in 0.046 seconds
+09:41:28.779768 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:28.780236 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+    
+        
+          alter table masar_dbt_135f861dda92485c.silver_trips change column
+              driver_id
+              comment '';
+        
+      
+  
+09:41:28.829698 [debug] [Thread-53 ]: SQL status: OK in 0.049 seconds
+09:41:28.836135 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.silver_trips"
+09:41:28.836631 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.silver_trips"} */
+
+    
+        
+          alter table masar_dbt_135f861dda92485c.silver_trips change column
+              fare_sar
+              comment '';
+        
+      
+  
+09:41:29.950210 [debug] [Thread-53 ]: SQL status: OK in 1.113 seconds
+09:41:29.956599 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: ROLLBACK
+09:41:29.956957 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:29.957291 [debug] [Thread-53 ]: On model.masar_day02_design.silver_trips: Close
+09:41:29.957983 [info ] [Thread-53 ]: 20 of 29 OK created sql incremental model masar_dbt_135f861dda92485c.silver_trips  [OK in 2.25s]
+09:41:29.958434 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.silver_trips
+09:41:29.959248 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:41:29.959563 [info ] [Thread-53 ]: 21 of 29 START test not_null_silver_trips_driver_id ............................ [RUN]
+09:41:29.959908 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.silver_trips, now test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a)
+09:41:29.960215 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:41:29.964181 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a"
+09:41:29.964720 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:41:29.966814 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a"
+09:41:29.967338 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:29.967643 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a"
+09:41:29.967935 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select driver_id
+from masar_dbt_135f861dda92485c.silver_trips
+where driver_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:29.968232 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:29.995535 [debug] [Thread-53 ]: SQL status: OK in 0.027 seconds
+09:41:30.390521 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a: ROLLBACK
+09:41:30.391002 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:30.391317 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a: Close
+09:41:30.391813 [info ] [Thread-53 ]: 21 of 29 PASS not_null_silver_trips_driver_id .................................. [PASS in 0.43s]
+09:41:30.392252 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:41:30.392595 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:41:30.392907 [info ] [Thread-53 ]: 22 of 29 START test not_null_silver_trips_fare_sar ............................. [RUN]
+09:41:30.393370 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a, now test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d)
+09:41:30.393663 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:41:30.398848 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d"
+09:41:30.399422 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:41:30.401424 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d"
+09:41:30.401917 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:30.402244 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d"
+09:41:30.402554 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select fare_sar
+from masar_dbt_135f861dda92485c.silver_trips
+where fare_sar is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:30.402843 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:30.409923 [debug] [Thread-53 ]: SQL status: OK in 0.007 seconds
+09:41:30.504613 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d: ROLLBACK
+09:41:30.505100 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:30.505417 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d: Close
+09:41:30.505912 [info ] [Thread-53 ]: 22 of 29 PASS not_null_silver_trips_fare_sar ................................... [PASS in 0.11s]
+09:41:30.506359 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:41:30.506689 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:41:30.507040 [info ] [Thread-53 ]: 23 of 29 START test not_null_silver_trips_trip_id .............................. [RUN]
+09:41:30.507401 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d, now test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a)
+09:41:30.507689 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:41:30.511348 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a"
+09:41:30.511872 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:41:30.513883 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a"
+09:41:30.514393 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:30.514683 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a"
+09:41:30.514959 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_id
+from masar_dbt_135f861dda92485c.silver_trips
+where trip_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:30.515250 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:30.522760 [debug] [Thread-53 ]: SQL status: OK in 0.007 seconds
+09:41:30.612321 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a: ROLLBACK
+09:41:30.612765 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:30.613062 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a: Close
+09:41:30.613595 [info ] [Thread-53 ]: 23 of 29 PASS not_null_silver_trips_trip_id .................................... [PASS in 0.11s]
+09:41:30.614288 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:41:30.614671 [debug] [Thread-53 ]: Began running node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:41:30.614960 [info ] [Thread-53 ]: 24 of 29 START test unique_silver_trips_trip_id ................................ [RUN]
+09:41:30.615329 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a, now test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8)
+09:41:30.615823 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:41:30.619688 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8"
+09:41:30.620222 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:41:30.622302 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8"
+09:41:30.622795 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:30.623092 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8"
+09:41:30.623410 [debug] [Thread-53 ]: On test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    trip_id as unique_field,
+    count(*) as n_records
+
+from masar_dbt_135f861dda92485c.silver_trips
+where trip_id is not null
+group by trip_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:30.623697 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:30.631919 [debug] [Thread-53 ]: SQL status: OK in 0.008 seconds
+09:41:30.778466 [debug] [Thread-53 ]: On test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8: ROLLBACK
+09:41:30.778915 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:30.779219 [debug] [Thread-53 ]: On test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8: Close
+09:41:30.779725 [info ] [Thread-53 ]: 24 of 29 PASS unique_silver_trips_trip_id ...................................... [PASS in 0.16s]
+09:41:30.780134 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:41:30.780862 [debug] [Thread-53 ]: Began running node model.masar_day02_design.mart_city_daily
+09:41:30.781324 [info ] [Thread-53 ]: 25 of 29 START sql table model masar_dbt_135f861dda92485c.mart_city_daily ...... [RUN]
+09:41:30.781696 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8, now model.masar_day02_design.mart_city_daily)
+09:41:30.781981 [debug] [Thread-53 ]: Began compiling node model.masar_day02_design.mart_city_daily
+09:41:30.784567 [debug] [Thread-53 ]: Writing injected SQL for node "model.masar_day02_design.mart_city_daily"
+09:41:30.785151 [debug] [Thread-53 ]: Began executing node model.masar_day02_design.mart_city_daily
+09:41:30.788603 [debug] [Thread-53 ]: Writing runtime sql for node "model.masar_day02_design.mart_city_daily"
+09:41:30.789199 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:30.789521 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.mart_city_daily"
+09:41:30.789823 [debug] [Thread-53 ]: On model.masar_day02_design.mart_city_daily: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.mart_city_daily"} */
+
+  
+    
+        create or replace table masar_dbt_135f861dda92485c.mart_city_daily
+      
+      
+    using delta
+      
+      
+      
+      
+      
+      comment 'One city/business-date aggregate. Exact totals reconcile to Silver.'
+      
+
+      as
+      -- Small learner-facing aggregate built from Silver, not receipt-grain staging.
+select trip_date_local, city, count(*) as trip_count,
+       cast(sum(fare_sar) as decimal(16,2)) as total_fare_sar
+from masar_dbt_135f861dda92485c.silver_trips
+group by trip_date_local, city
+  
+09:41:30.790111 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:31.277674 [debug] [Thread-53 ]: SQL status: OK in 0.487 seconds
+09:41:31.279741 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.mart_city_daily"
+09:41:31.280114 [debug] [Thread-53 ]: On model.masar_day02_design.mart_city_daily: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.mart_city_daily"} */
+
+    
+        
+          alter table masar_dbt_135f861dda92485c.mart_city_daily change column
+              city
+              comment '';
+        
+      
+  
+09:41:31.325878 [debug] [Thread-53 ]: SQL status: OK in 0.045 seconds
+09:41:31.330872 [debug] [Thread-53 ]: Using spark connection "model.masar_day02_design.mart_city_daily"
+09:41:31.331661 [debug] [Thread-53 ]: On model.masar_day02_design.mart_city_daily: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "model.masar_day02_design.mart_city_daily"} */
+
+    
+        
+          alter table masar_dbt_135f861dda92485c.mart_city_daily change column
+              trip_date_local
+              comment '';
+        
+      
+  
+09:41:31.380356 [debug] [Thread-53 ]: SQL status: OK in 0.048 seconds
+09:41:31.385976 [debug] [Thread-53 ]: On model.masar_day02_design.mart_city_daily: ROLLBACK
+09:41:31.386412 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:31.386708 [debug] [Thread-53 ]: On model.masar_day02_design.mart_city_daily: Close
+09:41:31.387407 [info ] [Thread-53 ]: 25 of 29 OK created sql table model masar_dbt_135f861dda92485c.mart_city_daily . [OK in 0.61s]
+09:41:31.387827 [debug] [Thread-53 ]: Finished running node model.masar_day02_design.mart_city_daily
+09:41:31.388716 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_mart_key
+09:41:31.389225 [info ] [Thread-53 ]: 26 of 29 START test assert_mart_key ............................................ [RUN]
+09:41:31.389639 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.mart_city_daily, now test.masar_day02_design.assert_mart_key)
+09:41:31.389937 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_mart_key
+09:41:31.392429 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_mart_key"
+09:41:31.392929 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_mart_key
+09:41:31.395070 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_mart_key"
+09:41:31.395586 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:31.395879 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_mart_key"
+09:41:31.396272 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_key: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_mart_key"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select trip_date_local, city from masar_dbt_135f861dda92485c.mart_city_daily
+group by trip_date_local, city having count(*) != 1
+  
+  
+      
+    ) dbt_internal_test
+09:41:31.396565 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:31.404683 [debug] [Thread-53 ]: SQL status: OK in 0.008 seconds
+09:41:31.738368 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_key: ROLLBACK
+09:41:31.738804 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:31.739085 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_key: Close
+09:41:31.739602 [info ] [Thread-53 ]: 26 of 29 PASS assert_mart_key .................................................. [PASS in 0.35s]
+09:41:31.739998 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_mart_key
+09:41:31.740342 [debug] [Thread-53 ]: Began running node test.masar_day02_design.assert_mart_reconciliation
+09:41:31.740635 [info ] [Thread-53 ]: 27 of 29 START test assert_mart_reconciliation ................................. [RUN]
+09:41:31.741066 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_mart_key, now test.masar_day02_design.assert_mart_reconciliation)
+09:41:31.741386 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.assert_mart_reconciliation
+09:41:31.745723 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.assert_mart_reconciliation"
+09:41:31.746319 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.assert_mart_reconciliation
+09:41:31.748375 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.assert_mart_reconciliation"
+09:41:31.748843 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:31.749149 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.assert_mart_reconciliation"
+09:41:31.749460 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_reconciliation: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.assert_mart_reconciliation"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Global totals must reconcile even though mart and fact have different grains.
+with silver as (
+ select count(*) as n, coalesce(sum(fare_sar),0) as fare from masar_dbt_135f861dda92485c.silver_trips
+), mart as (
+ select coalesce(sum(trip_count),0) as n, coalesce(sum(total_fare_sar),0) as fare
+ from masar_dbt_135f861dda92485c.mart_city_daily
+)
+select silver.n from silver cross join mart
+where silver.n != mart.n or silver.fare != mart.fare
+  
+  
+      
+    ) dbt_internal_test
+09:41:31.749734 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:31.762112 [debug] [Thread-53 ]: SQL status: OK in 0.012 seconds
+09:41:31.980425 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_reconciliation: ROLLBACK
+09:41:31.980888 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:31.981208 [debug] [Thread-53 ]: On test.masar_day02_design.assert_mart_reconciliation: Close
+09:41:31.981710 [info ] [Thread-53 ]: 27 of 29 PASS assert_mart_reconciliation ....................................... [PASS in 0.24s]
+09:41:31.982123 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.assert_mart_reconciliation
+09:41:31.982475 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:41:31.982772 [info ] [Thread-53 ]: 28 of 29 START test not_null_mart_city_daily_city .............................. [RUN]
+09:41:31.983107 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_mart_reconciliation, now test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88)
+09:41:31.983461 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:41:31.987211 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88"
+09:41:31.987755 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:41:31.989717 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88"
+09:41:31.990210 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:31.990508 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88"
+09:41:31.990791 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select city
+from masar_dbt_135f861dda92485c.mart_city_daily
+where city is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:31.991077 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:31.998432 [debug] [Thread-53 ]: SQL status: OK in 0.007 seconds
+09:41:32.123430 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88: ROLLBACK
+09:41:32.123871 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:32.124174 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88: Close
+09:41:32.124689 [info ] [Thread-53 ]: 28 of 29 PASS not_null_mart_city_daily_city .................................... [PASS in 0.14s]
+09:41:32.125112 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:41:32.125464 [debug] [Thread-53 ]: Began running node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:41:32.125755 [info ] [Thread-53 ]: 29 of 29 START test not_null_mart_city_daily_trip_date_local ................... [RUN]
+09:41:32.126088 [debug] [Thread-53 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88, now test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df)
+09:41:32.126402 [debug] [Thread-53 ]: Began compiling node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:41:32.130253 [debug] [Thread-53 ]: Writing injected SQL for node "test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df"
+09:41:32.130789 [debug] [Thread-53 ]: Began executing node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:41:32.132822 [debug] [Thread-53 ]: Writing runtime sql for node "test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df"
+09:41:32.133344 [debug] [Thread-53 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:32.133650 [debug] [Thread-53 ]: Using spark connection "test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df"
+09:41:32.133936 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_date_local
+from masar_dbt_135f861dda92485c.mart_city_daily
+where trip_date_local is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+09:41:32.134238 [debug] [Thread-53 ]: Opening a new connection, currently in state closed
+09:41:32.141476 [debug] [Thread-53 ]: SQL status: OK in 0.007 seconds
+09:41:32.224714 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df: ROLLBACK
+09:41:32.225193 [debug] [Thread-53 ]: Spark adapter: NotImplemented: rollback
+09:41:32.225507 [debug] [Thread-53 ]: On test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df: Close
+09:41:32.226012 [info ] [Thread-53 ]: 29 of 29 PASS not_null_mart_city_daily_trip_date_local ......................... [PASS in 0.10s]
+09:41:32.226453 [debug] [Thread-53 ]: Finished running node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:41:32.227857 [debug] [MainThread]: On master: ROLLBACK
+09:41:32.228456 [debug] [MainThread]: Opening a new connection, currently in state init
+09:41:32.228933 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+09:41:32.229482 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+09:41:32.229934 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+09:41:32.230373 [debug] [MainThread]: On master: ROLLBACK
+09:41:32.230774 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+09:41:32.231197 [debug] [MainThread]: On master: Close
+09:41:32.231753 [debug] [MainThread]: Connection 'master' was properly closed.
+09:41:32.232140 [debug] [MainThread]: Connection 'test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df' was properly closed.
+09:41:32.232690 [info ] [MainThread]: 
+09:41:32.233230 [info ] [MainThread]: Finished running 1 incremental model, 1 table model, 23 data tests, 4 view models in 0 hours 0 minutes and 7.40 seconds (7.40s).
+09:41:32.236951 [debug] [MainThread]: Command end result
+09:41:32.265409 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target/manifest.json
+09:41:32.267960 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target/semantic_manifest.json
+09:41:32.269654 [debug] [MainThread]: Wrote artifact RunExecutionResult to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/late_build/target/run_results.json
+09:41:32.269975 [info ] [MainThread]: 
+09:41:32.270304 [info ] [MainThread]: Completed successfully
+09:41:32.270556 [info ] [MainThread]: 
+09:41:32.270809 [info ] [MainThread]: Done. PASS=29 WARN=0 ERROR=0 SKIP=0 TOTAL=29
+09:41:32.271320 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 8.068928, "process_in_blocks": "0", "process_kernel_time": 0.5249, "process_mem_max_rss": "175952", "process_out_blocks": "44400", "process_user_time": 13.719187}
+09:41:32.271699 [debug] [MainThread]: Command `cli build` succeeded at 09:41:32.271639 after 8.07 seconds
+09:41:32.271981 [debug] [MainThread]: Flushing usage events

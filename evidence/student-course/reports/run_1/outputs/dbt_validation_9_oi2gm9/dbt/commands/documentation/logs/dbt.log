@@ -1,0 +1,298 @@
+
+
+============================== 09:36:19.467464 | daa3ed5b-9498-4b8c-b336-877a5caf6c7c ==============================
+09:36:19.467464 [info ] [MainThread]: Running with dbt=1.9.8
+09:36:19.468244 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'False', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/project/profiles', 'log_path': '/tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt -f /tmp/tmp37a2m_uz.json', 'introspect': 'True', 'static_parser': 'True', 'target_path': '/tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'False'}
+09:36:19.482464 [info ] [MainThread]: Registered adapter: spark=1.9.1
+09:36:19.500424 [debug] [MainThread]: checksum: 0013e076eac1f223a98da1a4cd20084e146744667ca7297f8091d1a48c6f7e7d, vars: {'reprocess_all': False}, profile: , target: , version: 1.9.8
+09:36:19.500905 [debug] [MainThread]: Partial parsing not enabled
+09:36:20.092960 [info ] [MainThread]: Found 6 models, 23 data tests, 3 sources, 474 macros
+09:36:20.094375 [info ] [MainThread]: 
+09:36:20.094710 [info ] [MainThread]: Concurrency: 1 threads (target='local')
+09:36:20.094967 [info ] [MainThread]: 
+09:36:20.095370 [debug] [MainThread]: Acquiring new spark connection 'master'
+09:36:20.096345 [debug] [ThreadPool]: Acquiring new spark connection 'list_None_masar_dbt_fffb4a30478e4041'
+09:36:20.098221 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+09:36:20.098552 [debug] [ThreadPool]: Using spark connection "list_None_masar_dbt_fffb4a30478e4041"
+09:36:20.098808 [debug] [ThreadPool]: On list_None_masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "list_None_masar_dbt_fffb4a30478e4041"} */
+show table extended in masar_dbt_fffb4a30478e4041 like '*'
+  
+09:36:20.099050 [debug] [ThreadPool]: Opening a new connection, currently in state init
+09:36:20.106293 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+09:36:20.112830 [debug] [ThreadPool]: On list_None_masar_dbt_fffb4a30478e4041: ROLLBACK
+09:36:20.113209 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+09:36:20.113478 [debug] [ThreadPool]: On list_None_masar_dbt_fffb4a30478e4041: Close
+09:36:20.115707 [debug] [Thread-73 ]: Began running node model.masar_day02_design.stg_drivers
+09:36:20.116126 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly list_None_masar_dbt_fffb4a30478e4041, now model.masar_day02_design.stg_drivers)
+09:36:20.116454 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.stg_drivers
+09:36:20.118845 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.stg_drivers"
+09:36:20.119447 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.stg_drivers
+09:36:20.119987 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.stg_drivers
+09:36:20.120330 [debug] [Thread-73 ]: Began running node model.masar_day02_design.stg_gps
+09:36:20.120646 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_drivers, now model.masar_day02_design.stg_gps)
+09:36:20.120926 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.stg_gps
+09:36:20.123708 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.stg_gps"
+09:36:20.124190 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.stg_gps
+09:36:20.124690 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.stg_gps
+09:36:20.124989 [debug] [Thread-73 ]: Began running node model.masar_day02_design.stg_trips
+09:36:20.125426 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_gps, now model.masar_day02_design.stg_trips)
+09:36:20.125698 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.stg_trips
+09:36:20.207758 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.stg_trips"
+09:36:20.208379 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.stg_trips
+09:36:20.208921 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.stg_trips
+09:36:20.209293 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:36:20.209692 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.stg_trips, now test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a)
+09:36:20.209973 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:36:20.213196 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a"
+09:36:20.213876 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:36:20.214421 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a
+09:36:20.214757 [debug] [Thread-73 ]: Began running node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:36:20.215110 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_drivers_driver_id.a38f982d3a, now test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4)
+09:36:20.215417 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:36:20.218251 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4"
+09:36:20.218680 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:36:20.219151 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4
+09:36:20.219489 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:36:20.219793 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_stg_drivers_driver_id.4bdb9070a4, now test.masar_day02_design.not_null_stg_gps_event_id.befc851f05)
+09:36:20.220066 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:36:20.222960 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_gps_event_id.befc851f05"
+09:36:20.223399 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:36:20.223881 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_gps_event_id.befc851f05
+09:36:20.224201 [debug] [Thread-73 ]: Began running node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:36:20.224539 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_gps_event_id.befc851f05, now test.masar_day02_design.unique_stg_gps_event_id.675d531bb5)
+09:36:20.224815 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:36:20.227649 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.unique_stg_gps_event_id.675d531bb5"
+09:36:20.228063 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:36:20.228559 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.unique_stg_gps_event_id.675d531bb5
+09:36:20.228864 [debug] [Thread-73 ]: Began running node model.masar_day02_design.int_trip_candidates
+09:36:20.229227 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_stg_gps_event_id.675d531bb5, now model.masar_day02_design.int_trip_candidates)
+09:36:20.229520 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.int_trip_candidates
+09:36:20.231601 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.int_trip_candidates"
+09:36:20.232055 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.int_trip_candidates
+09:36:20.232564 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.int_trip_candidates
+09:36:20.232872 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_dimension_and_gps_contract
+09:36:20.233212 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.int_trip_candidates, now test.masar_day02_design.assert_dimension_and_gps_contract)
+09:36:20.233546 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_dimension_and_gps_contract
+09:36:20.236041 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_dimension_and_gps_contract"
+09:36:20.236523 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_dimension_and_gps_contract
+09:36:20.237052 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_dimension_and_gps_contract
+09:36:20.237401 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_driver_relationship
+09:36:20.237734 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_dimension_and_gps_contract, now test.masar_day02_design.assert_driver_relationship)
+09:36:20.238030 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_driver_relationship
+09:36:20.240207 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_driver_relationship"
+09:36:20.240778 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_driver_relationship
+09:36:20.241327 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_driver_relationship
+09:36:20.241638 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_ingestion_contract
+09:36:20.241948 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_driver_relationship, now test.masar_day02_design.assert_ingestion_contract)
+09:36:20.242265 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_ingestion_contract
+09:36:20.244636 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_ingestion_contract"
+09:36:20.245073 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_ingestion_contract
+09:36:20.245600 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_ingestion_contract
+09:36:20.245914 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_no_same_revision_conflicts
+09:36:20.246248 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_ingestion_contract, now test.masar_day02_design.assert_no_same_revision_conflicts)
+09:36:20.246572 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_no_same_revision_conflicts
+09:36:20.248587 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_no_same_revision_conflicts"
+09:36:20.249005 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_no_same_revision_conflicts
+09:36:20.249539 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_no_same_revision_conflicts
+09:36:20.249843 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_stage_contract
+09:36:20.250151 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_no_same_revision_conflicts, now test.masar_day02_design.assert_stage_contract)
+09:36:20.250495 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_stage_contract
+09:36:20.252495 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_stage_contract"
+09:36:20.252913 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_stage_contract
+09:36:20.253436 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_stage_contract
+09:36:20.253744 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:36:20.254058 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_stage_contract, now test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333)
+09:36:20.254364 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:36:20.258348 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333"
+09:36:20.258818 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:36:20.259350 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333
+09:36:20.259649 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:36:20.259950 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_driver_id.88d3b2e333, now test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d)
+09:36:20.260272 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:36:20.263206 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d"
+09:36:20.263619 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:36:20.264088 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d
+09:36:20.264421 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:36:20.264726 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_end_utc.516e93fa6d, now test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd)
+09:36:20.265006 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:36:20.267902 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd"
+09:36:20.268383 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:36:20.268876 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd
+09:36:20.269226 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:36:20.269571 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_start_utc.a909f07edd, now test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2)
+09:36:20.269852 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:36:20.272820 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2"
+09:36:20.273291 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:36:20.273774 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2
+09:36:20.274085 [debug] [Thread-73 ]: Began running node model.masar_day02_design.silver_trips
+09:36:20.274439 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_stg_trips_trip_id.159f524fc2, now model.masar_day02_design.silver_trips)
+09:36:20.274722 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.silver_trips
+09:36:20.277546 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.silver_trips"
+09:36:20.278014 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.silver_trips
+09:36:20.278534 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.silver_trips
+09:36:20.278850 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:36:20.279187 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.silver_trips, now test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf)
+09:36:20.279479 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:36:20.282382 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf"
+09:36:20.282874 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:36:20.283410 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf
+09:36:20.283729 [debug] [Thread-73 ]: Began running node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:36:20.284043 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_int_trip_candidates_trip_id.7fb5c704cf, now test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4)
+09:36:20.284360 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:36:20.287201 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4"
+09:36:20.287806 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:36:20.288315 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4
+09:36:20.288620 [debug] [Thread-73 ]: Began running node model.masar_day02_design.mart_city_daily
+09:36:20.288921 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_int_trip_candidates_trip_id.3cbacc3ec4, now model.masar_day02_design.mart_city_daily)
+09:36:20.289228 [debug] [Thread-73 ]: Began compiling node model.masar_day02_design.mart_city_daily
+09:36:20.291085 [debug] [Thread-73 ]: Writing injected SQL for node "model.masar_day02_design.mart_city_daily"
+09:36:20.291573 [debug] [Thread-73 ]: Began executing node model.masar_day02_design.mart_city_daily
+09:36:20.292065 [debug] [Thread-73 ]: Finished running node model.masar_day02_design.mart_city_daily
+09:36:20.292398 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:36:20.292748 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly model.masar_day02_design.mart_city_daily, now test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a)
+09:36:20.293031 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:36:20.295948 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a"
+09:36:20.296397 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:36:20.296891 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a
+09:36:20.297248 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:36:20.297567 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_driver_id.b42ce4e47a, now test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d)
+09:36:20.297858 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:36:20.300767 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d"
+09:36:20.301419 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:36:20.301927 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d
+09:36:20.302258 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:36:20.302597 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_fare_sar.a3d12fee0d, now test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a)
+09:36:20.302891 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:36:20.305906 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a"
+09:36:20.306365 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:36:20.306884 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a
+09:36:20.307221 [debug] [Thread-73 ]: Began running node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:36:20.307570 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_silver_trips_trip_id.1b378f3f5a, now test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8)
+09:36:20.307853 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:36:20.311820 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8"
+09:36:20.312257 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:36:20.312735 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8
+09:36:20.313061 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_mart_key
+09:36:20.313420 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.unique_silver_trips_trip_id.194cb72da8, now test.masar_day02_design.assert_mart_key)
+09:36:20.313713 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_mart_key
+09:36:20.315566 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_mart_key"
+09:36:20.316042 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_mart_key
+09:36:20.316562 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_mart_key
+09:36:20.316863 [debug] [Thread-73 ]: Began running node test.masar_day02_design.assert_mart_reconciliation
+09:36:20.317204 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_mart_key, now test.masar_day02_design.assert_mart_reconciliation)
+09:36:20.317495 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.assert_mart_reconciliation
+09:36:20.319500 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.assert_mart_reconciliation"
+09:36:20.319966 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.assert_mart_reconciliation
+09:36:20.320486 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.assert_mart_reconciliation
+09:36:20.320791 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:36:20.321132 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.assert_mart_reconciliation, now test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88)
+09:36:20.321448 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:36:20.324341 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88"
+09:36:20.324758 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:36:20.325284 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88
+09:36:20.325598 [debug] [Thread-73 ]: Began running node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:36:20.325902 [debug] [Thread-73 ]: Re-using an available connection from the pool (formerly test.masar_day02_design.not_null_mart_city_daily_city.de79f32e88, now test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df)
+09:36:20.326200 [debug] [Thread-73 ]: Began compiling node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:36:20.329142 [debug] [Thread-73 ]: Writing injected SQL for node "test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df"
+09:36:20.329627 [debug] [Thread-73 ]: Began executing node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:36:20.330113 [debug] [Thread-73 ]: Finished running node test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df
+09:36:20.331056 [debug] [MainThread]: Connection 'master' was properly closed.
+09:36:20.331372 [debug] [MainThread]: Connection 'test.masar_day02_design.not_null_mart_city_daily_trip_date_local.17f0c2b7df' was properly closed.
+09:36:20.333610 [debug] [MainThread]: Command end result
+09:36:20.348795 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/manifest.json
+09:36:20.350370 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/semantic_manifest.json
+09:36:20.351423 [debug] [MainThread]: Wrote artifact RunExecutionResult to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/run_results.json
+09:36:20.352536 [debug] [MainThread]: Acquiring new spark connection 'generate_catalog'
+09:36:20.352820 [info ] [MainThread]: Building catalog
+09:36:20.359811 [debug] [ThreadPool]: Acquiring new spark connection 'masar_bronze_fffb4a30478e4041'
+09:36:20.360267 [debug] [ThreadPool]: On "masar_bronze_fffb4a30478e4041": cache miss for schema ".masar_bronze_fffb4a30478e4041", this is inefficient
+09:36:20.362017 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+09:36:20.362346 [debug] [ThreadPool]: Using spark connection "masar_bronze_fffb4a30478e4041"
+09:36:20.362607 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_bronze_fffb4a30478e4041"} */
+show table extended in masar_bronze_fffb4a30478e4041 like '*'
+  
+09:36:20.362852 [debug] [ThreadPool]: Opening a new connection, currently in state init
+09:36:20.369596 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+09:36:20.374582 [debug] [ThreadPool]: While listing relations in database=, schema=masar_bronze_fffb4a30478e4041, found: drivers, gps_events, trips, silver_trips__dbt_tmp
+09:36:20.374903 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_bronze_fffb4a30478e4041.drivers
+09:36:20.376488 [debug] [ThreadPool]: Using spark connection "masar_bronze_fffb4a30478e4041"
+09:36:20.376785 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_bronze_fffb4a30478e4041"} */
+
+      describe extended masar_bronze_fffb4a30478e4041.drivers
+  
+09:36:20.388261 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+09:36:20.395715 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_bronze_fffb4a30478e4041.gps_events
+09:36:20.397484 [debug] [ThreadPool]: Using spark connection "masar_bronze_fffb4a30478e4041"
+09:36:20.397793 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_bronze_fffb4a30478e4041"} */
+
+      describe extended masar_bronze_fffb4a30478e4041.gps_events
+  
+09:36:20.404527 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+09:36:20.408523 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_bronze_fffb4a30478e4041.trips
+09:36:20.410249 [debug] [ThreadPool]: Using spark connection "masar_bronze_fffb4a30478e4041"
+09:36:20.410557 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_bronze_fffb4a30478e4041"} */
+
+      describe extended masar_bronze_fffb4a30478e4041.trips
+  
+09:36:20.417353 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+09:36:20.421341 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation .silver_trips__dbt_tmp
+09:36:20.422459 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: ROLLBACK
+09:36:20.422762 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+09:36:20.423022 [debug] [ThreadPool]: On masar_bronze_fffb4a30478e4041: Close
+09:36:20.423460 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly masar_bronze_fffb4a30478e4041, now masar_dbt_fffb4a30478e4041)
+09:36:20.423778 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.int_trip_candidates
+09:36:20.425394 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+09:36:20.425734 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.425999 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.int_trip_candidates
+  
+09:36:20.426271 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+09:36:20.435830 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+09:36:20.439819 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.mart_city_daily
+09:36:20.441459 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.441762 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.mart_city_daily
+  
+09:36:20.448564 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+09:36:20.452251 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.silver_trips
+09:36:20.453981 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.454318 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.silver_trips
+  
+09:36:20.461172 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+09:36:20.465120 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.stg_drivers
+09:36:20.467828 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.468135 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.stg_drivers
+  
+09:36:20.471721 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+09:36:20.475377 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.stg_gps
+09:36:20.476972 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.477315 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.stg_gps
+  
+09:36:20.480764 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+09:36:20.484208 [debug] [ThreadPool]: Spark adapter: Getting table schema for relation masar_dbt_fffb4a30478e4041.stg_trips
+09:36:20.485837 [debug] [ThreadPool]: Using spark connection "masar_dbt_fffb4a30478e4041"
+09:36:20.486139 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "masar_dbt_fffb4a30478e4041"} */
+
+      describe extended masar_dbt_fffb4a30478e4041.stg_trips
+  
+09:36:20.489524 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+09:36:20.495518 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: ROLLBACK
+09:36:20.496011 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+09:36:20.496453 [debug] [ThreadPool]: On masar_dbt_fffb4a30478e4041: Close
+09:36:20.506230 [debug] [MainThread]: Wrote artifact CatalogArtifact to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/catalog.json
+09:36:20.521930 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/manifest.json
+09:36:20.523612 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/semantic_manifest.json
+09:36:20.523934 [info ] [MainThread]: Catalog written to /tmp/masar_validation_dcpdd2_u/run_1/day02/outputs/dbt_validation_9_oi2gm9/dbt/commands/documentation/target/catalog.json
+09:36:20.524507 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 1.0589482, "process_in_blocks": "3800", "process_kernel_time": 0.639238, "process_mem_max_rss": "175712", "process_out_blocks": "67424", "process_user_time": 18.497662}
+09:36:20.524943 [debug] [MainThread]: Command `cli docs generate` succeeded at 09:36:20.524880 after 1.06 seconds
+09:36:20.525267 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+09:36:20.525505 [debug] [MainThread]: Connection 'masar_dbt_fffb4a30478e4041' was properly closed.
+09:36:20.525749 [debug] [MainThread]: Flushing usage events

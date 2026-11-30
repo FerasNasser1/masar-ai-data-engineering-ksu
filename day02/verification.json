@@ -1,0 +1,68 @@
+{
+  "day": 2,
+  "status": "PASSED",
+  "independent_course_runs": 2,
+  "verified_at_utc": "2026-11-29T09:44:57.225422+00:00",
+  "dataset_manifest_sha256": "20a7e45bed2980b9394c10e8532da3b9f40f614366bb2df26a88610253e768e3",
+  "code_sha256": "2067cc0bc01d2066364446adb47d76ccd2c352970c2222f49f53517a731fe7c3",
+  "checks": {
+    "day": 2,
+    "status": "PASSED",
+    "stages": [
+      "lab03a_staging",
+      "lab03b_silver"
+    ],
+    "checks": {
+      "lab03a_staging": {
+        "counts_verified": true,
+        "delta_readback": true,
+        "drivers_unique_and_join_safe": true,
+        "gps_valid": true,
+        "typed_values_match_source_oracle": true
+      },
+      "lab03b_silver": {
+        "actual_delta_files": true,
+        "all_scenarios_match_independent_oracle": true,
+        "business_keys_unique": true,
+        "late_rows_retained": true,
+        "replay_preserves_business_content": true
+      }
+    },
+    "code_cells_executed": 7,
+    "code_sha256": "2067cc0bc01d2066364446adb47d76ccd2c352970c2222f49f53517a731fe7c3",
+    "notebook": "evidence/student-course/notebooks/run_1/day02.ipynb",
+    "notebook_sha256": "6b42855d64bfbcbccbad80b3566ae8ef7c98c0e0625ec1a95e4f31ffb8280b2e",
+    "metrics": {
+      "dataset": "MASAR_SMALL_V1",
+      "day": 2,
+      "metrics": {
+        "bronze_trip_receipts": 150,
+        "dbt_phase_rows": [
+          72,
+          72,
+          75,
+          75
+        ],
+        "silver_trips": 75,
+        "total_fare_sar": "1875.60"
+      },
+      "schema_version": "1.0"
+    },
+    "restored_previous_day": {
+      "status": "RESTORED_WITHOUT_OVERWRITE",
+      "day": 1,
+      "files_created": 48,
+      "workspace": "outputs/day01_bronze_3rocktrq"
+    },
+    "dbt_commands": 17,
+    "handoff_zip_verified": true,
+    "handoff_files": 895,
+    "elapsed_seconds": 119.49
+  },
+  "host": "GitHub Actions runner",
+  "source_git_revision": "dc1bdee5cf8182b55c8aaf222d19a0f59bae505b",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "colab_host_tested": false,
+  "workflow_url": "https://github.com/almiyead-rgb/masar-ai-data-engineering-ksu/actions/runs/46247948255"
+}
