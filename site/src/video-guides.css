@@ -1,0 +1,24 @@
+/* Optional, contextual video help. External links only; no player or autoplay. */
+.video-guide{margin:26px 0;padding:clamp(17px,3vw,26px);background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.video-guide-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:12px}
+.video-guide-header h3{font-size:20px}
+.video-flag,.video-meta{font-size:12px;font-weight:800;letter-spacing:.015em}
+.video-flag{padding:2px 8px;background:var(--pale);color:#155b56;border-radius:999px}
+.video-guide>p{margin-bottom:13px}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px;margin:0;padding:0;list-style:none}
+.video-grid>li{margin:0;padding:0;min-width:0}
+.video-card{display:grid;grid-template-columns:34px minmax(0,1fr) 16px;align-items:start;gap:10px;height:100%;padding:13px;background:white;border:1px solid var(--line);border-radius:8px}
+.video-card:hover{border-color:var(--teal);box-shadow:0 2px 8px #12334b12}
+.video-icon{display:grid;place-items:center;color:#155b56;background:var(--pale);border-radius:8px;width:34px;height:34px}
+.video-card>svg{margin-top:3px;color:var(--teal)}
+.video-title,.video-meta,.video-summary{display:block}
+.video-title{font-weight:800;line-height:1.35;color:var(--ink)}
+.video-meta,.video-summary{color:var(--muted);margin-top:3px;line-height:1.45}
+.video-summary{font-size:13px}
+.video-extra{margin-top:12px}
+.video-extra>summary{cursor:pointer;color:#155b56;font-weight:800;padding:6px 0}
+.video-extra>.video-grid{margin-top:8px}
+.video-inline-list{display:flex;flex-wrap:wrap;gap:7px 15px;align-items:center;margin:9px 0 14px}
+.video-inline-list>a{display:inline-flex;align-items:center;gap:5px;font-size:13px;line-height:1.5;font-weight:800;color:#155b56;text-decoration:underline;text-underline-offset:3px}
+.video-inline-list>a>svg{flex:none}
+@media(max-width:575px){.video-guide{margin:20px 0}.video-card{padding:11px}.video-guide-header{align-items:flex-start}}

@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 6.706,
+  "phase_seconds": {
+    "broker_readiness": 2.046,
+    "distribution": 2.329,
+    "existing_endpoint": 0.0,
+    "launch": 0.001,
+    "storage": 2.329
+  },
+  "status": "STARTED_HEALTHY_LOCAL_BROKER"
+}

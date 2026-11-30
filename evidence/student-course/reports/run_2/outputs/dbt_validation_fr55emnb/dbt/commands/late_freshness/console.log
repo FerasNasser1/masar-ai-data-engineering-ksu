@@ -1,0 +1,15 @@
+09:41:23  Running with dbt=1.9.8
+09:41:23  Registered adapter: spark=1.9.1
+09:41:23  Found 6 models, 23 data tests, 3 sources, 474 macros
+09:41:23  
+09:41:23  Concurrency: 1 threads (target='local')
+09:41:23  
+09:41:23  1 of 3 START freshness of bronze.drivers ....................................... [RUN]
+09:41:23  1 of 3 PASS freshness of bronze.drivers ........................................ [PASS in 0.11s]
+09:41:23  2 of 3 START freshness of bronze.gps_events .................................... [RUN]
+09:41:24  2 of 3 PASS freshness of bronze.gps_events ..................................... [PASS in 0.10s]
+09:41:24  3 of 3 START freshness of bronze.trips ......................................... [RUN]
+09:41:24  3 of 3 PASS freshness of bronze.trips .......................................... [PASS in 0.11s]
+09:41:24  
+09:41:24  Finished running 3 sources in 0 hours 0 minutes and 0.35 seconds (0.35s).
+09:41:24  Done.

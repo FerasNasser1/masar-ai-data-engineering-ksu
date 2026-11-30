@@ -1,0 +1,113 @@
+
+
+============================== 09:41:09.478911 | 5715738a-ddce-4d6b-9df9-8c1f008329b5 ==============================
+09:41:09.478911 [info ] [MainThread]: Running with dbt=1.9.8
+09:41:09.479388 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'False', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/project/profiles', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': '/tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target', 'invocation_command': 'dbt -f /tmp/tmp8g7mqylm.json', 'send_anonymous_usage_stats': 'False'}
+09:41:09.490614 [info ] [MainThread]: Registered adapter: spark=1.9.1
+09:41:09.509202 [debug] [MainThread]: checksum: 0013e076eac1f223a98da1a4cd20084e146744667ca7297f8091d1a48c6f7e7d, vars: {'reprocess_all': False}, profile: , target: , version: 1.9.8
+09:41:09.509812 [debug] [MainThread]: Partial parsing not enabled
+09:41:10.117268 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target/manifest.json
+09:41:10.119044 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target/semantic_manifest.json
+09:41:10.120990 [info ] [MainThread]: Found 6 models, 23 data tests, 3 sources, 474 macros
+09:41:10.122109 [info ] [MainThread]: 
+09:41:10.122444 [info ] [MainThread]: Concurrency: 1 threads (target='local')
+09:41:10.122697 [info ] [MainThread]: 
+09:41:10.123088 [debug] [MainThread]: Acquiring new spark connection 'master'
+09:41:10.124517 [debug] [ThreadPool]: Acquiring new spark connection 'list_None_masar_dbt_135f861dda92485c'
+09:41:10.126511 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.126829 [debug] [ThreadPool]: Using spark connection "list_None_masar_dbt_135f861dda92485c"
+09:41:10.127080 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "connection_name": "list_None_masar_dbt_135f861dda92485c"} */
+show table extended in masar_dbt_135f861dda92485c like '*'
+  
+09:41:10.127342 [debug] [ThreadPool]: Opening a new connection, currently in state init
+09:41:10.135993 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+09:41:10.144141 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: ROLLBACK
+09:41:10.144557 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+09:41:10.144814 [debug] [ThreadPool]: On list_None_masar_dbt_135f861dda92485c: Close
+09:41:10.146122 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.146522 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+09:41:10.147791 [debug] [Thread-33 ]: Began running node source.masar_day02_design.bronze.drivers
+09:41:10.148145 [info ] [Thread-33 ]: 1 of 3 START freshness of bronze.drivers ....................................... [RUN]
+09:41:10.148536 [debug] [Thread-33 ]: Re-using an available connection from the pool (formerly list_None_masar_dbt_135f861dda92485c, now source.masar_day02_design.bronze.drivers)
+09:41:10.148816 [debug] [Thread-33 ]: Began compiling node source.masar_day02_design.bronze.drivers
+09:41:10.149115 [debug] [Thread-33 ]: Began executing node source.masar_day02_design.bronze.drivers
+09:41:10.149563 [debug] [Thread-33 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.149836 [debug] [Thread-33 ]: Spark adapter: NotImplemented: commit
+09:41:10.151938 [debug] [Thread-33 ]: Using spark connection "source.masar_day02_design.bronze.drivers"
+09:41:10.152299 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.drivers: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "source.masar_day02_design.bronze.drivers"} */
+select
+      max(_ingested_at) as max_loaded_at,
+      current_timestamp() as snapshotted_at
+    from masar_bronze_135f861dda92485c.drivers
+    
+  
+09:41:10.152580 [debug] [Thread-33 ]: Opening a new connection, currently in state closed
+09:41:10.159743 [debug] [Thread-33 ]: SQL status: OK in 0.007 seconds
+09:41:10.261834 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.drivers: ROLLBACK
+09:41:10.262279 [debug] [Thread-33 ]: Spark adapter: NotImplemented: rollback
+09:41:10.262565 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.drivers: Close
+09:41:10.263110 [info ] [Thread-33 ]: 1 of 3 PASS freshness of bronze.drivers ........................................ [PASS in 0.11s]
+09:41:10.263548 [debug] [Thread-33 ]: Finished running node source.masar_day02_design.bronze.drivers
+09:41:10.263864 [debug] [Thread-33 ]: Began running node source.masar_day02_design.bronze.gps_events
+09:41:10.264144 [info ] [Thread-33 ]: 2 of 3 START freshness of bronze.gps_events .................................... [RUN]
+09:41:10.264498 [debug] [Thread-33 ]: Re-using an available connection from the pool (formerly source.masar_day02_design.bronze.drivers, now source.masar_day02_design.bronze.gps_events)
+09:41:10.264763 [debug] [Thread-33 ]: Began compiling node source.masar_day02_design.bronze.gps_events
+09:41:10.265051 [debug] [Thread-33 ]: Began executing node source.masar_day02_design.bronze.gps_events
+09:41:10.265487 [debug] [Thread-33 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.265755 [debug] [Thread-33 ]: Spark adapter: NotImplemented: commit
+09:41:10.267916 [debug] [Thread-33 ]: Using spark connection "source.masar_day02_design.bronze.gps_events"
+09:41:10.268287 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.gps_events: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "source.masar_day02_design.bronze.gps_events"} */
+select
+      max(_ingested_at) as max_loaded_at,
+      current_timestamp() as snapshotted_at
+    from masar_bronze_135f861dda92485c.gps_events
+    
+  
+09:41:10.268571 [debug] [Thread-33 ]: Opening a new connection, currently in state closed
+09:41:10.275105 [debug] [Thread-33 ]: SQL status: OK in 0.006 seconds
+09:41:10.367002 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.gps_events: ROLLBACK
+09:41:10.367486 [debug] [Thread-33 ]: Spark adapter: NotImplemented: rollback
+09:41:10.367768 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.gps_events: Close
+09:41:10.368326 [info ] [Thread-33 ]: 2 of 3 PASS freshness of bronze.gps_events ..................................... [PASS in 0.10s]
+09:41:10.368739 [debug] [Thread-33 ]: Finished running node source.masar_day02_design.bronze.gps_events
+09:41:10.369061 [debug] [Thread-33 ]: Began running node source.masar_day02_design.bronze.trips
+09:41:10.369387 [info ] [Thread-33 ]: 3 of 3 START freshness of bronze.trips ......................................... [RUN]
+09:41:10.369719 [debug] [Thread-33 ]: Re-using an available connection from the pool (formerly source.masar_day02_design.bronze.gps_events, now source.masar_day02_design.bronze.trips)
+09:41:10.369993 [debug] [Thread-33 ]: Began compiling node source.masar_day02_design.bronze.trips
+09:41:10.370290 [debug] [Thread-33 ]: Began executing node source.masar_day02_design.bronze.trips
+09:41:10.370704 [debug] [Thread-33 ]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.370963 [debug] [Thread-33 ]: Spark adapter: NotImplemented: commit
+09:41:10.373278 [debug] [Thread-33 ]: Using spark connection "source.masar_day02_design.bronze.trips"
+09:41:10.373628 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.trips: /* {"app": "dbt", "dbt_version": "1.9.8", "profile_name": "masar_local", "target_name": "local", "node_id": "source.masar_day02_design.bronze.trips"} */
+select
+      max(_ingested_at) as max_loaded_at,
+      current_timestamp() as snapshotted_at
+    from masar_bronze_135f861dda92485c.trips
+    
+  
+09:41:10.373916 [debug] [Thread-33 ]: Opening a new connection, currently in state closed
+09:41:10.380458 [debug] [Thread-33 ]: SQL status: OK in 0.006 seconds
+09:41:10.472272 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.trips: ROLLBACK
+09:41:10.472748 [debug] [Thread-33 ]: Spark adapter: NotImplemented: rollback
+09:41:10.473049 [debug] [Thread-33 ]: On source.masar_day02_design.bronze.trips: Close
+09:41:10.473636 [info ] [Thread-33 ]: 3 of 3 PASS freshness of bronze.trips .......................................... [PASS in 0.10s]
+09:41:10.474049 [debug] [Thread-33 ]: Finished running node source.masar_day02_design.bronze.trips
+09:41:10.475209 [debug] [MainThread]: On master: ROLLBACK
+09:41:10.475576 [debug] [MainThread]: Opening a new connection, currently in state init
+09:41:10.475857 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+09:41:10.476119 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+09:41:10.476385 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+09:41:10.476621 [debug] [MainThread]: On master: ROLLBACK
+09:41:10.476855 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+09:41:10.477107 [debug] [MainThread]: On master: Close
+09:41:10.477438 [debug] [MainThread]: Connection 'master' was properly closed.
+09:41:10.477672 [debug] [MainThread]: Connection 'source.masar_day02_design.bronze.trips' was properly closed.
+09:41:10.477934 [info ] [MainThread]: 
+09:41:10.478229 [info ] [MainThread]: Finished running 3 sources in 0 hours 0 minutes and 0.35 seconds (0.35s).
+09:41:10.493556 [debug] [MainThread]: Wrote artifact WritableManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target/manifest.json
+09:41:10.495531 [debug] [MainThread]: Wrote artifact SemanticManifest to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target/semantic_manifest.json
+09:41:10.496143 [debug] [MainThread]: Wrote artifact FreshnessResult to /tmp/masar_validation_dcpdd2_u/run_2/day02/outputs/dbt_validation_fr55emnb/dbt/commands/rerun_freshness/target/sources.json
+09:41:10.496437 [info ] [MainThread]: Done.
+09:41:10.496888 [debug] [MainThread]: Resource report: {"command_name": "freshness", "command_success": true, "command_wall_clock_time": 1.0190934, "process_in_blocks": "0", "process_kernel_time": 0.387056, "process_mem_max_rss": "174600", "process_out_blocks": "25864", "process_user_time": 8.875521}
+09:41:10.497363 [debug] [MainThread]: Command `cli source freshness` succeeded at 09:41:10.497294 after 1.02 seconds
+09:41:10.497668 [debug] [MainThread]: Flushing usage events
