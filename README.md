@@ -1,7 +1,7 @@
 # Masar
 ## Modern Data Engineering for AI Systems
 
-**Student project:** [Feras Alnasser’s Masar project and Day 1 evidence](student/PROJECT_README.md).
+**Student project:** [Feras Alnasser’s Masar project and Days 1–2 evidence](student/PROJECT_README.md).
 
 **SDA-DSC-214 · King Saud University students · Instructor: Meaad Al-Marri**
 
