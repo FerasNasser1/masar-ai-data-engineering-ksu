@@ -2,7 +2,7 @@
 
 A data engineering project for synthetic transport data. Masar keeps a record of each delivery, builds a trusted trip table, and checks trips and location events before they reach downstream consumers.
 
-**Project by Feras Alnasser · Days 1–4 complete**  
+**Project by Feras Nasser Alnasser · Days 1–4 complete**  
 [Open the executed Day 4 notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/day04/STUDENT.ipynb) · [Day 4 evidence index](results/day04/export.json)
 
 ## Course credit
