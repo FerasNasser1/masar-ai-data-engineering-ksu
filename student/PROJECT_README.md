@@ -79,7 +79,7 @@ flowchart TD
 |---|---|
 | [`data/masar-small-v1/`](../data/masar-small-v1/) | Fixed synthetic inputs and their source manifest |
 | [`src/masar/`](../src/masar/) · [`day02/dbt/`](../day02/dbt/) | Shared course implementation and dbt project |
-| [`day01/`](../day01/) · [`day02/`](../day02/) · [`day03/`](../day03/) · [`day04/`](../day04/) | Executed notebooks and daily course guides |
+| [`day01/`](../day01/) · [`day02/`](../day02/) · [`day03/`](../day03/) · [`day04/`](../day04/) · [`day05/`](../day05/) | Executed notebooks and daily course guides |
 | [`student/`](./) | Lab notes, reflections, architecture decisions, benchmark, and governance |
 | [`student/results/`](results/) | Small run reports and evidence indexes for GitHub review |
 
