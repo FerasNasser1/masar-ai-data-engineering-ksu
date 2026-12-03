@@ -2,14 +2,7 @@
 
 A data engineering project for synthetic transport data. Masar keeps a record of each delivery, builds a trusted trip table, and checks trips and location events before they reach downstream consumers.
 
-**Project by Feras Nasser Alnasser · Days 1–5 complete**  
-[Open the executed Day 5 notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/day05/STUDENT.ipynb) · [Day 5 evidence index](results/day05/export.json)
-
-## Course credit
-
-Developed as part of **Modern Data Engineering for AI Systems (SDA-DSC-214)**, using course materials by **Meaad Al-Marri**. [SDAIA Academy](https://github.com/SDAIAAcademy) · #SDAIAAcademy
-
-The course labs were executed in Colab. This repository records the measured results from each run and carries the verified state forward through the daily handoffs. [Course repository](https://github.com/almiyead-rgb/masar-ai-data-engineering-ksu) · [Original Masar project](https://github.com/almiyead-rgb/masar-modern-data-engineering)
+**Project by Feras Nasser Alnasser · Days 1–5 complete**
 
 ## Project overview
 
@@ -121,4 +114,10 @@ The Day 4 dependency report recorded Python **3.12.13**, Java **17**, Spark **3.
 
 ## Project version
 
-The completed project is published on [`main`](https://github.com/FerasNasser1/masar-ai-data-engineering-ksu/tree/main). The selected serving release is `0c039f9c2b304233acffd65a322381e1`. The repository commit and private handoff link identify the submission version. [Selected release manifest](results/day05/day01_bronze_oqw7py05/mini_lakehouse/serving_releases/0c039f9c2b304233acffd65a322381e1/release.json) · [Submission guide](../project/SUBMISSION.md)
+The completed project is published on [`main`](https://github.com/FerasNasser1/masar-ai-data-engineering-ksu/tree/main). The selected serving release is `0c039f9c2b304233acffd65a322381e1`. The repository commit and private handoff link identify the submission version. [Selected release manifest](results/day05/day01_bronze_oqw7py05/mini_lakehouse/serving_releases/0c039f9c2b304233acffd65a322381e1/release.json) · [Final evidence index](results/day05/export.json) · [Submission guide](../project/SUBMISSION.md)
+
+## Course credit
+
+Developed as part of **Modern Data Engineering for AI Systems (SDA-DSC-214)**, using course materials by **Meaad Al-Marri**. [SDAIA Academy](https://github.com/SDAIAAcademy) · #SDAIAAcademy
+
+The course labs were executed in Colab. This repository records the measured results from each run and carries the verified state forward through the daily handoffs. [Course repository](https://github.com/almiyead-rgb/masar-ai-data-engineering-ksu) · [Original Masar project](https://github.com/almiyead-rgb/masar-modern-data-engineering)

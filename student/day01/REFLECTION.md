@@ -8,8 +8,10 @@ Bronze contains 144 trip receipt rows, but only 72 unique trip IDs. How many bus
 
 > There are 72 business trips from 144 receipts. I kept all the receipts so I can figure out if the repeated receipts matter or not.
 
-
-
 ## Evidence from my run
 
-The Bronze readback counted 144 receipts and 72 distinct trip IDs. reports/bronze.json gives the trip counts by delivery: {'replay_002': 72, 'base_001': 72}.
+Bronze recorded 72 receipts in `base_001` and another 72 in `replay_002`. Across both deliveries, I counted 72 distinct trip IDs. [Bronze report](../results/day01/day01_bronze_oqw7py05/reports/bronze.json)
+
+## What I corrected after discussion
+
+The count stayed at 72. Keeping both deliveries lets me check which batch each receipt came from and see when the same trip arrived again.
