@@ -6,7 +6,7 @@
 
 [Project write-up](student/PROJECT_README.md) · [Lab notes and reflections](#lab-evidence) · [Repository structure](#repository-structure)
 
-Developed as part of SDA-DSC-214 using course materials by Meaad Al-Marri. [SDAIA Academy](https://github.com/SDAIAAcademy) #SDAIAAcademy
+
 
 
 
