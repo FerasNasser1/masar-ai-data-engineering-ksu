@@ -14,7 +14,7 @@ I restored the Day 4 handoff and ran the validated serving release and controlle
 2. The injected failure stopped candidate `29a3eed963dc4bfaa82a449a1e72cf26` after writing `gold.zone_hourly_demand`. Its release manifest was absent. The previous pointer stayed byte-for-byte unchanged, and the reader still read the first complete release.
 3. The recovered build selected `0c039f9c2b304233acffd65a322381e1` and recorded matching canonical business content for all eight products. The result is eight validated products from a new release ID.
 
-[Recovery report](../results/day05/day01_bronze_oqw7py05/reports/day05_recovery.json) · [Failed candidate report](../results/day05/day01_bronze_oqw7py05/reports/day05_failures/29a3eed963dc4bfaa82a449a1e72cf26.json) · [Selected release manifest](../results/day05/day01_bronze_oqw7py05/reports/day05_releases/0c039f9c2b304233acffd65a322381e1/release.json)
+[Recovery report](../results/day05/day01_bronze_oqw7py05/reports/day05_recovery.json) · [Failed candidate report](../results/day05/day01_bronze_oqw7py05/reports/day05_failures/29a3eed963dc4bfaa82a449a1e72cf26.json) · [Selected release manifest](../results/day05/day01_bronze_oqw7py05/mini_lakehouse/serving_releases/0c039f9c2b304233acffd65a322381e1/release.json)
 
 ## Rerun and recovery
 
