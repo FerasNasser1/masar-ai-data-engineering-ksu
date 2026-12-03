@@ -1,6 +1,6 @@
 # Masar Mini-Lakehouse
 
-**Feras Nasser Alnasser** · Modern Data Engineering for AI Systems · SDAIA Academy
+**Feras Nasser Alnasser** · Modern Data Engineering for AI Systems ·
 
 [Open the complete five-day notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/Masar_Project.ipynb)
 
