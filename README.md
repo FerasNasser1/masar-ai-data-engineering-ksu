@@ -4,6 +4,10 @@
 
 [Project write-up and lab evidence](student/PROJECT_README.md)
 
+Developed as part of SDA-DSC-214 using course materials by Meaad Al-Marri. [SDAIA Academy](https://github.com/SDAIAAcademy) #SDAIAAcademy
+
+
+
 ## Project overview
 
 A transport company receives trip files more than once, corrects fares after delivery, and receives GPS events out of order. Masar keeps the original receipts, applies approved corrections, and checks the data before publishing tables for reporting and forecasting.
