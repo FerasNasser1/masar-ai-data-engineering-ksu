@@ -2,6 +2,8 @@
 
 **Feras Nasser Alnasser** · Modern Data Engineering for AI Systems · SDAIA Academy
 
+[Open the complete five-day notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/Masar_Project.ipynb)
+
 [Project write-up and lab evidence](student/PROJECT_README.md)
 
 Developed as part of SDA-DSC-214 using course materials by Meaad Al-Marri. [SDAIA Academy](https://github.com/SDAIAAcademy) #SDAIAAcademy

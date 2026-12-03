@@ -4,6 +4,8 @@ A data engineering project for synthetic transport data. Masar keeps a record of
 
 **Project by Feras Nasser Alnasser · Days 1–5 complete**
 
+[Open the complete five-day notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/Masar_Project.ipynb)
+
 ## Project overview
 
 Masar receives trip and driver files and GPS event messages. A repeated delivery can inflate revenue, a late trip can leave a reporting day incomplete, and a fare correction needs to update the right trip while preserving its history. The pipeline keeps original receipts for traceability and produces typed trip records that can be checked before approval.
