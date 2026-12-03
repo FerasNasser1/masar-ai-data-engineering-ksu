@@ -4,7 +4,7 @@
 
 [Open the complete five-day notebook in Colab](https://colab.research.google.com/github/FerasNasser1/masar-ai-data-engineering-ksu/blob/main/Masar_Project.ipynb)
 
-[Project write-up](student/PROJECT_README.md) · [Lab notes and reflections](#lab-evidence)
+[Project write-up](student/PROJECT_README.md) · [Lab notes and reflections](#lab-evidence) · [Repository structure](#repository-structure)
 
 Developed as part of SDA-DSC-214 using course materials by Meaad Al-Marri. [SDAIA Academy](https://github.com/SDAIAAcademy) #SDAIAAcademy
 
@@ -39,11 +39,27 @@ PySpark ingests the source files into Bronze Delta tables. Silver merges trips b
 
 ## Repository structure
 
-| Location | Contents |
+### Notebooks and course files
+
+| Path | What you’ll find |
 |---|---|
-| `day01/` through `day05/` | Executed daily notebooks and course guides |
-| [student](student/) | Lab notes, daily reflections, benchmarks, governance, and project write-up |
-| [student/results](student/results/) | Run reports, release manifests, and final CSV exports |
+| [`Masar_Project.ipynb`](Masar_Project.ipynb) | Combined notebook for Labs 01–08, with saved outputs from all five days. |
+| [`data/masar-small-v1/`](data/masar-small-v1/) | Fixed synthetic trip, driver, and GPS inputs, plus files for replay, late arrivals, fare corrections, and quality cases. The [manifest](data/masar-small-v1/manifest.json) records the source hashes. |
+| [`day01/`](day01/) · [`day02/`](day02/) · [`day03/`](day03/) · [`day04/`](day04/) · [`day05/`](day05/) | Five executed `STUDENT.ipynb` notebooks in their original paths, alongside daily guides, completion checks, and lab walkthroughs. |
+| [`day02/dbt/`](day02/dbt/) · [`day05/sql/`](day05/sql/) | dbt models, tests, and profiles for Silver, plus the Spark SQL query used to verify BI totals. |
+| [`src/masar/`](src/masar/) | Shared course code the notebooks call for Bronze ingestion, Silver and dbt, Delta corrections, Kafka and quality checks, and Gold serving. |
+| [`docs/`](docs/) · [`project/`](project/) · [`assessment/`](assessment/) | Setup and expected results, project brief and submission checklist, and the grading rubric. |
+
+### My project evidence
+
+| Path | What you’ll find |
+|---|---|
+| [`student/PROJECT_README.md`](student/PROJECT_README.md) | Business problem, architecture, run order, observed results, and project limits. |
+| [`student/DECISIONS.md`](student/DECISIONS.md) · [`student/BENCHMARKS.md`](student/BENCHMARKS.md) · [`student/GOVERNANCE.md`](student/GOVERNANCE.md) | Architecture and cost decisions, measured scan timings, and ownership, lineage, access, and retention decisions. |
+| `student/day01/` through `student/day05/` | Eight lab notes and five daily reflections from my runs. [Open the day-by-day index](#lab-evidence). |
+| [`student/results/`](student/results/) | Colab run reports, dbt checks, release manifests, and the eight [final CSV exports](student/PROJECT_README.md#final-data-products). |
+
+The GitHub evidence includes the small reports and exports. The run instructions describe how to restore the private Drive handoff archives for the full Delta tables and checkpoints.
 
 ## Quick start
 
