@@ -39,27 +39,45 @@ PySpark ingests the source files into Bronze Delta tables. Silver merges trips b
 
 ## Repository structure
 
-### Notebooks and course files
+```text
+masar-ai-data-engineering-ksu/
+├── README.md                              # Overview and evidence links
+├── Masar_Project.ipynb                     # One notebook for Labs 01–08, with outputs
+├── data/
+│   ├── DICTIONARY.md                      # Source fields and meanings
+│   └── masar-small-v1/                    # Fixed synthetic dataset
+│       ├── trips.csv, drivers.csv, gps.ndjson
+│       ├── late_trips.csv, correction.csv
+│       ├── gps_replay.ndjson, gps_late.ndjson
+│       ├── quality_cases.csv, schema_change.csv
+│       └── manifest.json                  # Input file hashes
+├── day01/ … day05/                        # One folder for each day
+│   ├── STUDENT.ipynb                      # Executed daily Colab notebook
+│   ├── README.md, CONCEPTS.md, COMPLETION.md
+│   └── labs/                             # Lab briefs and walkthroughs
+├── day02/dbt/                             # Silver models, tests, and profiles
+├── day05/sql/                             # Spark SQL query for BI verification
+├── src/masar/                             # Shared course pipeline code
+│   ├── sources.py, bronze.py               # Source checks and Bronze ingestion
+│   ├── silver.py, dbt_lab.py               # Silver transformations and dbt
+│   ├── delta_lab.py                        # Delta corrections and recovery
+│   ├── streaming.py, kafka_local.py, quality_gate.py
+│   └── serving.py                          # Gold release, BI, and AI
+├── student/                               # My write-up and run evidence
+│   ├── PROJECT_README.md                   # Architecture, run order, results, and limits
+│   ├── DECISIONS.md, BENCHMARKS.md, GOVERNANCE.md
+│   ├── day01/                              # LAB01_NOTES, LAB02_NOTES, REFLECTION
+│   ├── day02/                              # LAB03_NOTES, REFLECTION
+│   ├── day03/                              # LAB04_NOTES, REFLECTION
+│   ├── day04/                              # LAB05_NOTES, LAB06_NOTES, REFLECTION
+│   ├── day05/                              # LAB07_NOTES, LAB08_NOTES, REFLECTION
+│   └── results/                            # Daily reports, manifests, and eight final CSVs
+├── docs/                                  # Setup and expected results
+├── project/                               # Project brief and submission checklist
+└── assessment/                            # Grading rubric
+```
 
-| Path | What you’ll find |
-|---|---|
-| [`Masar_Project.ipynb`](Masar_Project.ipynb) | Combined notebook for Labs 01–08, with saved outputs from all five days. |
-| [`data/masar-small-v1/`](data/masar-small-v1/) | Fixed synthetic trip, driver, and GPS inputs, plus files for replay, late arrivals, fare corrections, and quality cases. The [manifest](data/masar-small-v1/manifest.json) records the source hashes. |
-| [`day01/`](day01/) · [`day02/`](day02/) · [`day03/`](day03/) · [`day04/`](day04/) · [`day05/`](day05/) | Five executed `STUDENT.ipynb` notebooks in their original paths, alongside daily guides, completion checks, and lab walkthroughs. |
-| [`day02/dbt/`](day02/dbt/) · [`day05/sql/`](day05/sql/) | dbt models, tests, and profiles for Silver, plus the Spark SQL query used to verify BI totals. |
-| [`src/masar/`](src/masar/) | Shared course code the notebooks call for Bronze ingestion, Silver and dbt, Delta corrections, Kafka and quality checks, and Gold serving. |
-| [`docs/`](docs/) · [`project/`](project/) · [`assessment/`](assessment/) | Setup and expected results, project brief and submission checklist, and the grading rubric. |
-
-### My project evidence
-
-| Path | What you’ll find |
-|---|---|
-| [`student/PROJECT_README.md`](student/PROJECT_README.md) | Business problem, architecture, run order, observed results, and project limits. |
-| [`student/DECISIONS.md`](student/DECISIONS.md) · [`student/BENCHMARKS.md`](student/BENCHMARKS.md) · [`student/GOVERNANCE.md`](student/GOVERNANCE.md) | Architecture and cost decisions, measured scan timings, and ownership, lineage, access, and retention decisions. |
-| `student/day01/` through `student/day05/` | Eight lab notes and five daily reflections from my runs. [Open the day-by-day index](#lab-evidence). |
-| [`student/results/`](student/results/) | Colab run reports, dbt checks, release manifests, and the eight [final CSV exports](student/PROJECT_README.md#final-data-products). |
-
-The GitHub evidence includes the small reports and exports. The run instructions describe how to restore the private Drive handoff archives for the full Delta tables and checkpoints.
+[Lab notes and reflections](#lab-evidence) · [Run reports](student/results/) · [Final CSV exports](student/PROJECT_README.md#final-data-products) · [Private handoff instructions](student/PROJECT_README.md#quick-start)
 
 ## Quick start
 
